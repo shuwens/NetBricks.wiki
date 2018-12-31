@@ -1,5 +1,6 @@
 ## Note: 
-Before all this, you need to install `gcc`
+
+Before all this, you need to be root user and install `gcc`.
 
 1. setup Rust nightly as mentioned in README
 2. install debian system dependencies:
