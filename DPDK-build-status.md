@@ -1,6 +1,11 @@
-# DPDK build error
+# DPDK build status
 
-## error msg
+* Ubuntu 18.04 -- working
+* Ubuntu 16.04 -- breaking
+* Ubuntu 14.04 -- breaking
+
+
+## error msg in 16.04 and 14.04
 
 ```== Build lib/librte_eal/linuxapp/igb_uio
 /home/vagrant/netbricks/3rdparty/dpdk/mk/rte.module.mk:78: recipe for target 'igb_uio.ko' failed
