@@ -39,10 +39,13 @@ Issue [here](https://github.com/rust-lang/rfcs/pull/1358#issuecomment-217736851)
 ### However
 * LLVM issue with Rust alignment? [issue](https://github.com/rust-lang/rust/issues/33626#issuecomment-275591288)
 
-### some impl
+### packed and align
 
 * [Implementation of `#[repr(packed(n))]` RFC 1399. #48528](https://github.com/rust-lang/rust/pull/48528)
 * [`#[repr(packed(N))]` (tracking issue for RFC 1399) #33158](https://github.com/rust-lang/rust/issues/33158)
+* [rfcs/text/1358-repr-align.md](https://github.com/rust-lang/rfcs/blob/master/text/1358-repr-align.md)
+* [repr(packed) allows invalid unaligned loads #27060](https://github.com/rust-lang/rust/issues/27060)
+
 ## Issue 3: features
 
 **Description:** the `heap_api` and `unique` features in `framework/src/lib.rs` are causing compiling errors.
