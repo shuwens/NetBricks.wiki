@@ -1,3 +1,5 @@
+## alloc::Opaque issue
+**Description:** `std::alloc` has changed and `alloc::Opaque` no longer exists
 ```bash
 error[E0432]: unresolved import `std::alloc::Opaque`
  --> framework/src/allocators/cache_aligned.rs:1:47
@@ -5,14 +7,15 @@ error[E0432]: unresolved import `std::alloc::Opaque`
 1 | use std::alloc::{self, Alloc, Global, Layout, Opaque};
   |                                               ^^^^^^ no `Opaque` in `alloc`
 
-warning: unused import: `Global`
- --> framework/src/allocators/cache_aligned.rs:1:31
-  |
-1 | use std::alloc::{self, Alloc, Global, Layout, Opaque};
-  |                               ^^^^^^
-  |
-  = note: #[warn(unused_imports)] on by default
+```
 
+
+
+## Issue 2: packed type
+**Description:** packed type cannot transitively contain a `[repr(align)]` type
+
+
+```bash
 error[E0588]: packed type cannot transitively contain a `[repr(align)]` type
   --> framework/src/shared_state/directory.rs:13:1
    |
@@ -25,13 +28,6 @@ error[E0588]: packed type cannot transitively contain a `[repr(align)]` type
 19 | | }
    | |_^
 
-error: aborting due to 2 previous errors
-
-Some errors occurred: E0432, E0588.
-For more information about an error, try `rustc --explain E0432`.
-error: Could not compile `e2d2`.
 ```
 
-* std::alloc is changed and Opaque no longer exists
-* error[E0588]: packed type cannot transitively contain a `[repr(align)]` type
  
