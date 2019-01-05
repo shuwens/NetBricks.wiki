@@ -14,7 +14,7 @@ The `Opaque` was firstly discussed ([here](https://github.com/rust-lang/rust/iss
 **Solution:** use `u8` instead.
 
 ## Issue 2: packed type
-**Description:** struct DirectoryHeader are defined as packed type, however the struct contains align type implicitly which is causing the Rust compiler to throw out an error.
+**Description:** struct DirectoryHeader are defined as packed type, however the struct contains align type implicitly which is causing the Rust compiler to throw out an error.([rust referece](https://doc.rust-lang.org/reference/type-layout.html#the-align-representation))
 
 
 ```bash
