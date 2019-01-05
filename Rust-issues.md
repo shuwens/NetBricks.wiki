@@ -33,8 +33,10 @@ error[E0588]: packed type cannot transitively contain a `[repr(align)]` type
 ```
 
 Issue [here](https://github.com/rust-lang/rfcs/pull/1358#issuecomment-217736851)
- 
-**Solution:** Currently I am getting rid of `packed`. As from the Advanced Rust Book ([packed can cause performance penalty](https://doc.rust-lang.org/nightly/nomicon/other-reprs.html#reprpacked))
+
+**Current Solution:** Since packed is used to strip out padding, we can use align(N) here to enforce the rule.
+
+**Alternative Solution:** Getting rid of `packed`. As from the Advanced Rust Book ([packed can cause performance penalty](https://doc.rust-lang.org/nightly/nomicon/other-reprs.html#reprpacked))
 
 ### However
 * LLVM issue with Rust alignment? [issue](https://github.com/rust-lang/rust/issues/33626#issuecomment-275591288)
