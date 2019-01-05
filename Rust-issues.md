@@ -36,6 +36,9 @@ Issue [here](https://github.com/rust-lang/rfcs/pull/1358#issuecomment-217736851)
  
 **Solution:** Currently I am getting rid of `packed`. As from the Advanced Rust Book ([packed can cause performance penalty](https://doc.rust-lang.org/nightly/nomicon/other-reprs.html#reprpacked))
 
+### However
+* LLVM issue with Rust alignment? [issue](https://github.com/rust-lang/rust/issues/33626#issuecomment-275591288)
+
 ## Issue 3: features
 
 **Description:** the `heap_api` and `unique` features in `framework/src/lib.rs` are causing compiling errors.
