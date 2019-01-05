@@ -11,6 +11,7 @@ error[E0432]: unresolved import `std::alloc::Opaque`
 
 The `Opaque` was firstly discussed ([here](https://github.com/rust-lang/rust/issues/32838#issuecomment-392935110))in Allocator trait, but was later removed during a GlobalAllocator discussion ([here](https://github.com/rust-lang/rust/issues/49668#issuecomment-393263510))
 
+**Solution:** use `u8` instead.
 
 ## Issue 2: packed type
 **Description:** struct DirectoryHeader are defined as packed type, however the struct contains align type implicitly which is causing the Rust compiler to throw out an error.
