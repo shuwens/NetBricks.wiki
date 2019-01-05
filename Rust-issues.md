@@ -9,6 +9,7 @@ error[E0432]: unresolved import `std::alloc::Opaque`
 
 ```
 
+The `Opaque` was firstly discussed ([here](https://github.com/rust-lang/rust/issues/32838#issuecomment-392935110))in Allocator trait, but was later removed during a GlobalAllocator discussion ([here](https://github.com/rust-lang/rust/issues/49668#issuecomment-393263510))
 
 
 ## Issue 2: packed type
