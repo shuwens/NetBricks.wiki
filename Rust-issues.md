@@ -13,7 +13,7 @@ The `Opaque` was firstly discussed ([here](https://github.com/rust-lang/rust/iss
 
 
 ## Issue 2: packed type
-**Description:** packed type cannot transitively contain a `[repr(align)]` type
+**Description:** struct DirectoryHeader are defined as packed type, however the struct contains align type implicitly which is causing the Rust compiler to throw out an error.
 
 
 ```bash
