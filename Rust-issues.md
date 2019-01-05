@@ -34,7 +34,7 @@ error[E0588]: packed type cannot transitively contain a `[repr(align)]` type
 
 Issue [here](https://github.com/rust-lang/rfcs/pull/1358#issuecomment-217736851)
  
-**Solution:** Currently I am getting rid of `packed`
+**Solution:** Currently I am getting rid of `packed`. As from the Advanced Rust Book ([packed can cause performance penalty](https://doc.rust-lang.org/nightly/nomicon/other-reprs.html#reprpacked))
 
 ## Issue 3: features
 
