@@ -38,6 +38,6 @@ Issue [here](https://github.com/rust-lang/rfcs/pull/1358#issuecomment-217736851)
 
 ## Issue 3: features
 
-**Description:** the heap_api and unique features are causing the Rust compiler to throw out errors
+**Description:** the heap_api and unique features are causing compiling errors
 
 **Solutions**: get rid of unique -- it is now ptr_internals, getting rid of heap_api -- deprecated gracefully?
