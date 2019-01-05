@@ -34,3 +34,4 @@ error[E0588]: packed type cannot transitively contain a `[repr(align)]` type
 
 Issue [here](https://github.com/rust-lang/rfcs/pull/1358#issuecomment-217736851)
  
+**Solution:** Currently I am getting rid of `packed`
