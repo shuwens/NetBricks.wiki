@@ -1,4 +1,4 @@
-## alloc::Opaque issue
+## Issue 1: alloc::Opaque issue
 **Description:** `std::alloc` has changed and `alloc::Opaque` no longer exists
 ```bash
 error[E0432]: unresolved import `std::alloc::Opaque`
