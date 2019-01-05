@@ -35,3 +35,9 @@ error[E0588]: packed type cannot transitively contain a `[repr(align)]` type
 Issue [here](https://github.com/rust-lang/rfcs/pull/1358#issuecomment-217736851)
  
 **Solution:** Currently I am getting rid of `packed`
+
+## Issue 3: features
+
+**Description:** the heap_api and unique features are causing the Rust compiler to throw out errors
+
+**Solutions**: get rid of unique -- it is now ptr_internals, getting rid of heap_api -- deprecated gracefully?
