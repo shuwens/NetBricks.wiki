@@ -13,7 +13,21 @@ This fork is setup for the purpose of my own research
 **Failed on tcp_payload**
 
 ### ./build.sh doc
-**Finished w/o errir**
+**Finished w/o error**
+
+### ./build.sh lint
+```bash
+error[E0463]: can't find crate for `clippy`
+  --> framework/src/lib.rs:21:37
+   |
+21 | #![cfg_attr(feature = "dev", plugin(clippy))]
+   |                                     ^^^^^^ can't find crate
+
+error: aborting due to previous error
+
+For more information about this error, try `rustc --explain E0463`.
+error: Could not compile `e2d2`.
+```
 
 ### Situations
 **build rust**
