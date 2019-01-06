@@ -14,3 +14,6 @@ This fork is setup for the purpose of my own research
 
 ### ./build.sh doc
 **Failed**
+
+### Situations
+**build rust**
