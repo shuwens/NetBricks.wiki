@@ -35,8 +35,8 @@ For more information about this error, try `rustc --explain E0463`.
 error: Could not compile `e2d2`.
 ```
 
-## cargo check
-
+### cargo check
+**passed**
 
 ### Situations
 **build rust**
