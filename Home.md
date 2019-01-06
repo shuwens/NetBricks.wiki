@@ -6,7 +6,8 @@ This fork is setup for the purpose of my own research
 
 **beta** should have all the stable changes I made
 
-## build
+# build Netbricks
+
 **Finished w/o error**
 
 ### ./build.sh test
