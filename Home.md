@@ -6,4 +6,7 @@ This fork is setup for the purpose of my own research
 
 **beta** should have all the stable changes I made
 
-# ./build.sh
+## build
+
+### ./build.sh test
+
