@@ -10,13 +10,17 @@ This fork is setup for the purpose of my own research
 **Finished w/o error**
 
 ### ./build.sh test
-**Failed on tcp_payload**
+**Failed on tcp_payload (???)**
+
+add instrumentation to understand it
 
 ### ./build.sh doc
 **Finished w/o error**
 
 ### ./build.sh lint
-This is not working!!!
+
+clippy crate is causing problem.
+
 ```bash
 error[E0463]: can't find crate for `clippy`
   --> framework/src/lib.rs:21:37
