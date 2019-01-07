@@ -7,8 +7,10 @@ This fork is setup for the purpose of my own research
 **beta** should have all the stable changes I made
 
 # build Netbricks
-
+## nightly
 **Finished w/o error**
+
+However, for `clippy` or `rls`, we need to stick to 2018-12-31 for example.
 
 ### ./build.sh test
 **Failed on tcp_payload (???)**
