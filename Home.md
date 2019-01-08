@@ -17,6 +17,9 @@ This fork is setup for the purpose of my own research
 ## ./build.sh doc
 **Finished w/o error**
 
+## ./build.sh build_test *
+**Finished w/o error**
+
 ## ./build.sh test
 **Failed on tcp_payload (???)**
 
