@@ -1,4 +1,4 @@
-Welcome to the NetBricks wiki!
+Welcome to the NetBricks wiki! For the documentation please see [here](https://jethrosun.github.io/NetBricks/doc/)
 
 This fork is setup for the purpose of my own research
 
