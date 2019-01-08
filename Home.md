@@ -20,6 +20,8 @@ This fork is setup for the purpose of my own research
 ## ./build.sh build_test *
 **Finished w/o error**
 
+## ./build.sh build_container
+**Failed: i128 unstable*
 ## ./build.sh test
 **Failed on tcp_payload (???)**
 
