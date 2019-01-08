@@ -2,25 +2,27 @@ Welcome to the NetBricks wiki!
 
 This fork is setup for the purpose of my own research
 
-**dev** should maintain all of my changes 
+* **dev** should maintain all of my changes 
+* **beta** should have all the stable changes I made
 
-**beta** should have all the stable changes I made
-
-# build Netbricks
+# building Netbricks
 ## nightly
 **Finished w/o error**
 
-However, for `clippy` or `rls`, we need to stick to 2018-12-31 for example.
+     However, for `clippy` or `rls`, we need to stick to 2018-12-31 for example.
 
-### ./build.sh test
+### cargo check
+**passed successfully**
+
+## ./build.sh doc
+**Finished w/o error**
+
+## ./build.sh test
 **Failed on tcp_payload (???)**
 
 add instrumentation to understand it
 
-### ./build.sh doc
-**Finished w/o error**
-
-### ./build.sh lint
+## ./build.sh lint
 
 clippy crate is causing problem.
 
@@ -36,12 +38,6 @@ error: aborting due to previous error
 For more information about this error, try `rustc --explain E0463`.
 error: Could not compile `e2d2`.
 ```
-
-### cargo check
-**passed**
-
-### Situations
-**build rust**
 
 # Experiment recreate
 what do I need
