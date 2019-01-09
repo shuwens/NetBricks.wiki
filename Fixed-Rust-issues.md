@@ -53,3 +53,7 @@ Issue [here](https://github.com/rust-lang/rfcs/pull/1358#issuecomment-217736851)
 **Description:** the `heap_api` and `unique` features in `framework/src/lib.rs` are causing compiling errors.
 
 **Solutions**: get rid of `unique` -- it is now `ptr_internals`, getting rid of `heap_api` -- deprecated gracefully?
+
+## Issue 4: LLVM/Clang
+clang 5.0 is fine
+but clang 6.0 and 7.0 will complain:
