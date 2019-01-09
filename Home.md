@@ -5,30 +5,27 @@ This fork is setup for the purpose of my own research
 * **dev** should maintain all of my changes 
 * **beta** should have all the stable changes I made
 
-# building Netbricks
-## nightly
+# Netbricks status
+## building nightly
 **Finished w/o error**
 
      However, for `clippy` or `rls`, we need to stick to 2018-12-31 for example.
 
-### cargo check
+#### cargo check
 **passed successfully**
 
-## ./build.sh doc
+### ./build.sh doc
 **Finished w/o error**
 
-## ./build.sh build_test *
+### ./build.sh build_test *
 **Finished w/o error**
 
-## ./build.sh build_container
-**Failed: i128 unstable**
-
-## ./build.sh test
+### ./build.sh test
 **Failed on tcp_payload (???)**
 
 add instrumentation to understand it
 
-## ./build.sh lint
+### ./build.sh lint
 
 clippy crate is causing problem.
 
@@ -44,6 +41,9 @@ error: aborting due to previous error
 For more information about this error, try `rustc --explain E0463`.
 error: Could not compile `e2d2`.
 ```
+
+## ./build.sh build_container
+**Failed: i128 unstable**
 
 # Experiment recreate
 what do I need
