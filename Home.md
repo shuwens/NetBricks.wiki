@@ -43,6 +43,8 @@ error: Could not compile `e2d2`.
 ```
 
 ## NetBricks Containers
+debian:testing??? 
+ubuntu???
 
 ### ./build.sh build_container
 **Failed: i128 unstable**
