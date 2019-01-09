@@ -4,6 +4,7 @@
 * Ubuntu 16.04 -- breaking
 * Ubuntu 14.04 -- breaking
 
+**DPDK 17.08 vswitch is copied from 16,11**
 
 ## error msg in 16.04 and 14.04
 
