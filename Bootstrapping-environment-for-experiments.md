@@ -10,3 +10,8 @@
 
 * disable hyperthreading
 * all cores are running at constant 2.6 GHz
+* enable hardware virtualization like Intel VT
+
+Used two vswitch in the eval:
+* OVS DPDK
+* BESS/SoftNIC
