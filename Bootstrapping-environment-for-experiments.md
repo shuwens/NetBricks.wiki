@@ -2,4 +2,7 @@
 
 1. scripts/tuning
 2. RH tuned?
+[link 1](https://www.linuxsecrets.com/2892-tuned-for-linux-performance)
+[link 2](https://serverfault.com/questions/518629/understanding-redhats-recommended-tuned-profiles/518709#518709)
+[link 3](https://www.tecmint.com/redhat-vs-debian-administrative-point-of-view/)
 
