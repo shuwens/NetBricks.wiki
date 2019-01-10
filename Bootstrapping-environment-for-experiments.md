@@ -15,3 +15,9 @@
 Used two vswitch in the eval:
 * OVS DPDK
 * BESS/SoftNIC
+
+For VMs:
+* KVM
+
+Packet gen? 
+- DPDK based packed generator -- which one?
