@@ -6,3 +6,7 @@
 [link 2](https://serverfault.com/questions/518629/understanding-redhats-recommended-tuned-profiles/518709#518709)
 [link 3](https://www.tecmint.com/redhat-vs-debian-administrative-point-of-view/)
 
+## NetBricks evaluation
+
+* disable hyperthreading
+* all cores are running at constant 2.6 GHz
