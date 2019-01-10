@@ -20,7 +20,7 @@ For VMs:
 * KVM
 
 Packet gen? 
-- DPDK based packed generator -- which one?
+- [DPDK based packed generator](https://github.com/melvinw/pktgen)
 
 Cores:
 - depend on how many cores are assigned for the container
