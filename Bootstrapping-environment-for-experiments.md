@@ -21,3 +21,6 @@ For VMs:
 
 Packet gen? 
 - DPDK based packed generator -- which one?
+
+Cores:
+- depend on how many cores are assigned for the container
