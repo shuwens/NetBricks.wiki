@@ -2,9 +2,7 @@
 
 * Ubuntu 18.04 -- working
 * Ubuntu 16.04 -- working
-* Ubuntu 14.04 -- breaking
-
-**DPDK 17.08 vswitch is copied from 16,11**
+* Ubuntu 14.04 -- not working because has no clang-5.0
 
 ## error msg in 16.04 and 14.04
 
