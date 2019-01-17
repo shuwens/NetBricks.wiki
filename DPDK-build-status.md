@@ -1,7 +1,7 @@
 # DPDK build status
 
 * Ubuntu 18.04 -- working
-* Ubuntu 16.04 -- breaking
+* Ubuntu 16.04 -- working
 * Ubuntu 14.04 -- breaking
 
 **DPDK 17.08 vswitch is copied from 16,11**
