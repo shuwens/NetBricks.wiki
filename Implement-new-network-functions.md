@@ -1,5 +1,5 @@
 ### TLS certs validation
-[chain cert validation](https://www.slashroot.in/how-does-ssltls-chain-certificates-and-its-validation-work)
+[How Does SSL/TLS Chain Certificates and Its Validation work?](https://www.slashroot.in/how-does-ssltls-chain-certificates-and-its-validation-work)
 
 ### DNS mapping validator
 
