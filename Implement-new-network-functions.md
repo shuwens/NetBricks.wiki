@@ -5,10 +5,7 @@
 
 * [rustls](https://github.com/ctz/rustls)
 * [rustls doc](https://docs.rs/rustls/0.15.0/rustls)
-
 * [webpki](https://github.com/briansmith/webpki)
-
-
 * [native-tls](https://github.com/sfackler/rust-native-tls)
 * [native-tls doc](https://docs.rs/native-tls/0.2.2/native_tls/)
 
