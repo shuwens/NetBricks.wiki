@@ -192,4 +192,7 @@ Enabling Certificate Transparency!
 
 ### DNS mapping validation
 
+#### Rust lib
+
+* [trust-dns](https://github.com/bluejekyll/trust-dns) ([trust-dns doc]())
 ### Detect malware in network and block them
