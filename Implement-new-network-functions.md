@@ -132,7 +132,7 @@ Enabling Certificate Transparency!
                                 }
                             )
                         ),
-                        SignedCertificateTimestampRequest,
+                        *SignedCertificateTimestampRequest,*
                         KeyShare(
                             [
                                 KeyShareEntry {
