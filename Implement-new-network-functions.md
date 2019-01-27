@@ -10,7 +10,7 @@
 * [native-tls](https://github.com/sfackler/rust-native-tls), [native-tls doc](https://docs.rs/native-tls/0.2.2/native_tls/): feels like this one is obsolete
 
 #### Very simple TLS client
-```sh
+```
 [15:20] jethros@jethros.dev ~/tmp/rustls (master *%) $ ./target/debug/examples/tlsclient --verbose  google.com
 Makeing config
 Enabling Certificate Transparency!
@@ -132,7 +132,7 @@ Enabling Certificate Transparency!
                                 }
                             )
                         ),
-                        *SignedCertificateTimestampRequest,*
+                        **SignedCertificateTimestampRequest,**
                         KeyShare(
                             [
                                 KeyShareEntry {
