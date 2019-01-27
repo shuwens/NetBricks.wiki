@@ -7,7 +7,7 @@
 * [webpki](https://github.com/briansmith/webpki)
 * [CT-logs](https://github.com/ctz/ct-logs) ([CT-logs doc](https://docs.rs/ct-logs/0.5.1/ct_logs/))
 * [SCT.rs](https://github.com/ctz/sct.rs) ([SCT.rs doc](https://docs.rs/sct/0.5.0/sct/))
-* [native-tls](https://github.com/sfackler/rust-native-tls) ([native-tls doc](https://docs.rs/native-tls/0.2.2/native_tls/)): feels like this one is obsolete
+* [native-tls](https://github.com/sfackler/rust-native-tls) ([native-tls doc](https://docs.rs/native-tls/0.2.2/native_tls/)): more depend on the platform?
 
 #### Very simple TLS client
 ```
