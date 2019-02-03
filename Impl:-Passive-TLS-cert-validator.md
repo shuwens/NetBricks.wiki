@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/redsift/ingraind/master/config.toml.example
