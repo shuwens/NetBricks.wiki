@@ -2,8 +2,14 @@
 ## DPDK in general
 [doc](https://doc.dpdk.org/guides/linux_gsg/index.html)
 
-### Linux drivers
+### Linux drivers/kernel modules
 [DPDK doc-linux driver](https://doc.dpdk.org/guides/linux_gsg/linux_drivers.html) 
+
+* uio_pci_generic
+* igb_uio (I believe in NetBricks they use this kernel module)
+* vfio-pci
+
+
 
 ## vimdiff common_linuxapp-17.08 common_linuxapp-17.08.container
 ```sh
