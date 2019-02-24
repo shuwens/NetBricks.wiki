@@ -6,7 +6,7 @@
 [DPDK doc-linux driver](https://doc.dpdk.org/guides/linux_gsg/linux_drivers.html) 
 
 * uio_pci_generic
-* igb_uio (I believe in NetBricks they use this kernel module)
+* *igb_uio* (I believe in NetBricks they use this kernel module)
 * vfio-pci
 
 
