@@ -2,6 +2,9 @@
 
 ## DPDK setup
 
+### Node 1 (marshall):
+### Node 2 (mathers):
+
 ## Performance tuning
  
 **not currently tested**
