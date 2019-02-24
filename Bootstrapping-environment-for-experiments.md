@@ -5,11 +5,11 @@ This should be trivial since we can use our script and then is just building the
 
 ## 2. DPDK setup
 
-### Node 1 (marshall):
+### WIP--Node 1 (marshall): 
 
 
 
-### Node 2 (mathers):
+### WIP--Node 2 (mathers):
 
 ## Performance tuning
  
