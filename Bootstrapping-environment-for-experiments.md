@@ -1,8 +1,12 @@
 # NetBricks env setup
 
-## DPDK setup
+## 1. Build NetBricks
+This should be trivial since we can use our script and then is just building the crate.
+
+## 2. DPDK setup
 
 ### Node 1 (marshall):
+
 ### Node 2 (mathers):
 
 ## Performance tuning
