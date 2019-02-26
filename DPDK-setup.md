@@ -7,6 +7,9 @@
 
 * uio_pci_generic
 * **igb_uio** (I believe in NetBricks they use this kernel module)
+```sh
+$ apt install dpdk-igb-uio-dkms
+```
 * vfio-pci
 
 
