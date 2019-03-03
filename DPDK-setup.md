@@ -1,6 +1,7 @@
 
 ## DPDK in general
-[doc](https://doc.dpdk.org/guides/linux_gsg/index.html)
+[doc](https://doc.dpdk.org/guides/linux_gsg/index.html)   
+[DPDK 17.08](https://doc.dpdk.org/guides-17.08/linux_gsg/index.html)
 
 ### Linux drivers/kernel modules
 [DPDK doc-linux driver](https://doc.dpdk.org/guides/linux_gsg/linux_drivers.html) 
