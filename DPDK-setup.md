@@ -16,6 +16,8 @@ $ apt install dpdk-igb-uio-dkms
 ### huge page size?
 default_hugepagesz=1G hugepagesz=1G hugepages=4?
 
+### NUMA
+setup with 1 numa node?
 
 ## vimdiff common_linuxapp-17.08 common_linuxapp-17.08.container
 ```sh
