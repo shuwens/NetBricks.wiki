@@ -13,8 +13,9 @@ $ apt install dpdk-igb-uio-dkms
 ```
 * vfio-pci
 
-### huge page size?
-default_hugepagesz=1G hugepagesz=1G hugepages=4?
+### huge page size
+[ubuntu setup guide](http://www.sdx4u.net/2018/07/02/install-dpdk-ubuntu-16-04/)
+
 
 ### NUMA
 setup with 1 numa node?
