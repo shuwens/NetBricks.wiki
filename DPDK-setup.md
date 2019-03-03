@@ -13,6 +13,8 @@ $ apt install dpdk-igb-uio-dkms
 ```
 * vfio-pci
 
+### huge page size?
+default_hugepagesz=1G hugepagesz=1G hugepages=4?
 
 
 ## vimdiff common_linuxapp-17.08 common_linuxapp-17.08.container
