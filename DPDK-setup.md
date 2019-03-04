@@ -58,6 +58,8 @@ $ apt install dpdk-igb-uio-dkms
 
 ### huge page size
 [ubuntu setup guide](http://www.sdx4u.net/2018/07/02/install-dpdk-ubuntu-16-04/)
+`GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=16 hugepagesz=2M hugepages=2048 iommu=pt intel_iommu=on isolcpus=1-27,29-55"`
+[reference](https://software.intel.com/en-us/articles/using-open-vswitch-with-dpdk-for-inter-vm-nfv-applications)
 
 
 ### NUMA
