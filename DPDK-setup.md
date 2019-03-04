@@ -1,5 +1,5 @@
 
-## DPDK setup status: Pass
+# DPDK setup status: Pass
 
 ```bash
 [23:29] jethros@marshall ~/dev/netbricks/test/macswap (dev *%) $ ./check.sh
@@ -42,7 +42,7 @@ reading from file /tmp/out.pcap, link-type EN10MB (Ethernet)
 PASS
 ```
 
-## DPDK in general
+# DPDK in general
 [doc](https://doc.dpdk.org/guides/linux_gsg/index.html)   
 [DPDK 17.08](https://doc.dpdk.org/guides-17.08/linux_gsg/index.html)
 
@@ -56,25 +56,36 @@ $ apt install dpdk-igb-uio-dkms
 ```
 * vfio-pci
 
-### huge page size
+## huge page size
 [ubuntu setup guide](http://www.sdx4u.net/2018/07/02/install-dpdk-ubuntu-16-04/)
 
 `GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=16 hugepagesz=2M hugepages=2048 iommu=pt intel_iommu=on isolcpus=1-27,29-55"`
 [reference](https://software.intel.com/en-us/articles/using-open-vswitch-with-dpdk-for-inter-vm-nfv-applications)
 
+## DPDK performance tuning and Tuned
+
+[Chapter 8. NFV performance tuning with OVS-DPDK](https://access.redhat.com/documentation/en-us/reference_architectures/2017/html/deploying_mobile_networks_using_red_hat_openstack_platform_10/nfv_performance_tuning_with_ovs_dpdk)
+
+[Chapter 4. Configure DPDK Accelerated Open vSwitch (OVS) for Networking](https://access.redhat.com/documentation/en-us/red_hat_openstack_platform/10/html/network_functions_virtualization_configuration_guide/part-dpdk-configure)
+
+[Network Functions Virtualization Planning and Configuration Guide](https://access.redhat.com/documentation/en-us/red_hat_openstack_platform/12/html-single/network_functions_virtualization_planning_and_configuration_guide/index/)
+
+[Troubleshooting packet drop with NFV DPDK ](https://www.redhat.com/en/blog/troubleshooting-packet-drop-nfv-dpdk) 
+
+[Network Functions Virtualization Planning and Configuration Guide](https://access.redhat.com/documentation/en-us/red_hat_openstack_platform/13/html-single/network_functions_virtualization_planning_and_configuration_guide/index)
 
 ### NUMA
 setup with 1 numa node?
 
-## vimdiff common_linuxapp-17.08 common_linuxapp-17.08.container
+### vimdiff common_linuxapp-17.08 common_linuxapp-17.08.container
 ```sh
 CONFIG_RTE_EAL_IGB_UIO=y
 CONFIG_RTE_KNI_KMOD=y
 ```
 
-## DPDK 2.2.x
+### DPDK 2.2.x
 [doc]()
 
-## DPDK 17.08
+### DPDK 17.08
 [doc](https://doc.dpdk.org/guides/linux_gsg/index.html)
 
