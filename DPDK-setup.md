@@ -62,6 +62,25 @@ $ apt install dpdk-igb-uio-dkms
 `GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=16 hugepagesz=2M hugepages=2048 iommu=pt intel_iommu=on isolcpus=1-27,29-55"`
 [reference](https://software.intel.com/en-us/articles/using-open-vswitch-with-dpdk-for-inter-vm-nfv-applications)
 
+### other hugepage example setup
+[Install DPDK (Ubuntu 16.04 and CentOS 7)](http://www.sdx4u.net/2018/07/02/install-dpdk-ubuntu-16-04/)
+
+[ClickController/prepare_host.sh](https://github.com/ronssemaxim/ClickController/blob/e2c39ed0c4c518e717dccb5daa38630d26146d9f/prepare_host.sh)
+
+[iCan-sharp-tools-docs/ovs_dpdk_install_steps](https://github.com/jkong85/iCan-sharp-tools-docs/blob/9cd160c88ed267c23112f083327be06d2c0c9aeb/ovs_dpdk_install_steps)
+
+[2017-05-22-nfv os config.md](https://github.com/byHAN/byhan.github.io/blob/64533b0bcd017c1baf20ab3bd0f5445b3b495d52/_posts/%E6%8A%80%E6%9C%AF/2017-05-22-nfv%20os%20config.md)
+
+[org/network/ovs-install.org](https://github.com/sunhualing/org/blob/56d0194455ef3213342028de6b02b6d31a6fa552/network/ovs-install.org)
+
+[lagopus/docs/how-to-allocate-1gb-hugepages.md](https://github.com/lagopus/lagopus/blob/master/docs/how-to-allocate-1gb-hugepages.md)
+
+[SO: Hugepagesize is not increasing to 1G in VM](https://stackoverflow.com/questions/44379170/hugepagesize-is-not-increasing-to-1g-in-vm)
+
+[Thread: Has anyone gotten 1G hugepages working in 18.04?](https://ubuntuforums.org/showthread.php?t=2409166)
+
+[How to enable and config hugepage and transparent hugepages on RHEL,CentOS](http://fibrevillage.com/sysadmin/536-how-to-enable-and-config-hugepage-and-transparent-hugepages-on-rhel-centos)
+
 ## DPDK performance tuning and Tuned
 
 [Chapter 8. NFV performance tuning with OVS-DPDK](https://access.redhat.com/documentation/en-us/reference_architectures/2017/html/deploying_mobile_networks_using_red_hat_openstack_platform_10/nfv_performance_tuning_with_ovs_dpdk)
