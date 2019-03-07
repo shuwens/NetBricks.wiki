@@ -1,45 +1,6 @@
-
-# DPDK setup status: Pass
-
-```bash
-[23:29] jethros@marshall ~/dev/netbricks/test/macswap (dev *%) $ ./check.sh
-[sudo] password for jethros:
-Going to start with configuration Configuration: name: recv mempool size: 2047 core cache: 32 primary core: 0
- Ports:
-        Port dpdk:eth_pcap0,rx_pcap=data/http_lemmy.pcap,tx_pcap=/tmp/out.pcap RXQ_Count: 1 RX_Queues: [ 1 ] TXQ_Count: 1 TX_Queues: 1 RXD: 128 TXD: 128 Loopback false
-Cores:
-        1
-
-Failed to detect # of NUMA nodes from: /sys/devices/system/node/possible. Assuming a single-node system...
-EAL: Detected 12 lcore(s)
-EAL: Probing VFIO support...
-Running on node 0
-Devname: "eth_pcap0,rx_pcap=data/http_lemmy.pcap,tx_pcap=/tmp/out.pcap"
-PMD: Initializing pmd_pcap for eth_pcap0
-PMD: Creating pcap-backed ethdev on numa socket 4294967295
-Going to try and use port 0
-Running on node 0
-Receiving port port: 00:00:00:01:02:03 (0) rxq: 0 txq: 0
-Running 1 pipelines
-Starting scheduler on 1
-reading from file /tmp/out.pcap, link-type EN10MB (Ethernet)
-00:1c:73:00:00:99 (oui Unknown) > 0c:c4:7a:a9:28:1e (oui Unknown), ethertype IPv4 (0x0800), length 74: simba.ist.berkeley.edu.43748 > 131.160.96.66.static.eigbox.net.http: Flags [S], seq 2542439059, win 29200, options [mss 1460,sackOK,TS val 36323029 ecr 0,nop,wscale 7], length 0
-0c:c4:7a:a9:28:1e (oui Unknown) > 00:1c:73:3c:e4:d0 (oui Unknown), ethertype IPv4 (0x0800), length 74: 131.160.96.66.static.eigbox.net.http > simba.ist.berkeley.edu.43748: Flags [S.], seq 634151470, ack 2542439060, win 4380, options [mss 1460,nop,nop,TS val 2377788335 ecr 36323029,sackOK,eol], length 0
-00:1c:73:00:00:99 (oui Unknown) > 0c:c4:7a:a9:28:1e (oui Unknown), ethertype IPv4 (0x0800), length 66: simba.ist.berkeley.edu.43748 > 131.160.96.66.static.eigbox.net.http: Flags [.], ack 1, win 29200, options [nop,nop,TS val 36323047 ecr 2377788335], length 0
-00:1c:73:00:00:99 (oui Unknown) > 0c:c4:7a:a9:28:1e (oui Unknown), ethertype IPv4 (0x0800), length 144: simba.ist.berkeley.edu.43748 > 131.160.96.66.static.eigbox.net.http: Flags [P.], seq 1:79, ack 1, win 29200, options [nop,nop,TS val 36323047 ecr 2377788335], length 78: HTTP: GET / HTTP/1.1
-0c:c4:7a:a9:28:1e (oui Unknown) > 00:1c:73:3c:e4:d0 (oui Unknown), ethertype IPv4 (0x0800), length 66: 131.160.96.66.static.eigbox.net.http > simba.ist.berkeley.edu.43748: Flags [.], ack 79, win 4458, options [nop,nop,TS val 2377788409 ecr 36323047], length 0
-0c:c4:7a:a9:28:1e (oui Unknown) > 00:1c:73:3c:e4:d0 (oui Unknown), ethertype IPv4 (0x0800), length 1514: 131.160.96.66.static.eigbox.net.http > simba.ist.berkeley.edu.43748: Flags [P.], seq 1:1449, ack 79, win 4458, options [nop,nop,TS val 2377788410 ecr 36323047], length 1448: HTTP: HTTP/1.1 200 OK
-00:1c:73:00:00:99 (oui Unknown) > 0c:c4:7a:a9:28:1e (oui Unknown), ethertype IPv4 (0x0800), length 66: simba.ist.berkeley.edu.43748 > 131.160.96.66.static.eigbox.net.http: Flags [.], ack 1449, win 31856, options [nop,nop,TS val 36323066 ecr 2377788410], length 0
-0c:c4:7a:a9:28:1e (oui Unknown) > 00:1c:73:3c:e4:d0 (oui Unknown), ethertype IPv4 (0x0800), length 1514: 131.160.96.66.static.eigbox.net.http > simba.ist.berkeley.edu.43748: Flags [P.], seq 1449:2897, ack 79, win 4458, options [nop,nop,TS val 2377788410 ecr 36323047], length 1448: HTTP
-00:1c:73:00:00:99 (oui Unknown) > 0c:c4:7a:a9:28:1e (oui Unknown), ethertype IPv4 (0x0800), length 66: simba.ist.berkeley.edu.43748 > 131.160.96.66.static.eigbox.net.http: Flags [.], ack 2897, win 34752, options [nop,nop,TS val 36323066 ecr 2377788410], length 0
-0c:c4:7a:a9:28:1e (oui Unknown) > 00:1c:73:3c:e4:d0 (oui Unknown), ethertype IPv4 (0x0800), length 231: 131.160.96.66.static.eigbox.net.http > simba.ist.berkeley.edu.43748: Flags [P.], seq 2897:3062, ack 79, win 4458, options [nop,nop,TS val 2377788410 ecr 36323047], length 165: HTTP
-00:1c:73:00:00:99 (oui Unknown) > 0c:c4:7a:a9:28:1e (oui Unknown), ethertype IPv4 (0x0800), length 66: simba.ist.berkeley.edu.43748 > 131.160.96.66.static.eigbox.net.http: Flags [.], ack 3062, win 37648, options [nop,nop,TS val 36323066 ecr 2377788410], length 0
-00:1c:73:00:00:99 (oui Unknown) > 0c:c4:7a:a9:28:1e (oui Unknown), ethertype IPv4 (0x0800), length 66: simba.ist.berkeley.edu.43748 > 131.160.96.66.static.eigbox.net.http: Flags [F.], seq 79, ack 3062, win 37648, options [nop,nop,TS val 36323066 ecr 2377788410], length 0
-0c:c4:7a:a9:28:1e (oui Unknown) > 00:1c:73:3c:e4:d0 (oui Unknown), ethertype IPv4 (0x0800), length 66: 131.160.96.66.static.eigbox.net.http > simba.ist.berkeley.edu.43748: Flags [.], ack 80, win 4458, options [nop,nop,TS val 2377788484 ecr 36323066], length 0
-0c:c4:7a:a9:28:1e (oui Unknown) > 00:1c:73:3c:e4:d0 (oui Unknown), ethertype IPv4 (0x0800), length 66: 131.160.96.66.static.eigbox.net.http > simba.ist.berkeley.edu.43748: Flags [F.], seq 3062, ack 80, win 4458, options [nop,nop,TS val 2377788484 ecr 36323066], length 0
-00:1c:73:00:00:99 (oui Unknown) > 0c:c4:7a:a9:28:1e (oui Unknown), ethertype IPv4 (0x0800), length 66: simba.ist.berkeley.edu.43748 > 131.160.96.66.static.eigbox.net.http: Flags [.], ack 3063, win 37648, options [nop,nop,TS val 36323085 ecr 2377788484], length 0
-----
-PASS
+# Ubuntu setup
+```sh
+GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=10 nosoftlockup processor.max_cstate=0 intel_idle.max_cstate=0 intel_pstate=disable pcie_aspm.policy=performance noht transparent_hugepages=never isolcpus=4-8 irqaffinity=0-3 nohz_full=4-8 rcu_nocbs=4-8 acpi=off apm=off"
 ```
 
 # DPDK in general
