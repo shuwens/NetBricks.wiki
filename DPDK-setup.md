@@ -1,4 +1,6 @@
 # Ubuntu setup
+8/16/3 = 27
+3/7/2 = 12
 ```sh
 GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=10 nosoftlockup processor.max_cstate=0 intel_idle.max_cstate=0 intel_pstate=disable pcie_aspm.policy=performance noht transparent_hugepages=never isolcpus=4-8 irqaffinity=0-3 nohz_full=4-8 rcu_nocbs=4-8 acpi=off apm=off"
 ```
