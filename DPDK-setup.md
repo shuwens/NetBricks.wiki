@@ -1,8 +1,15 @@
 # Ubuntu setup
-
+## conservative config
+isolated cpu: 3~10
 ```sh
 GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=10 nosoftlockup processor.max_cstate=0 intel_idle.max_cstate=0 intel_pstate=disable pcie_aspm.policy=performance noht transparent_hugepages=never isolcpus=3-10 irqaffinity=0-2 nohz_full=3-10 rcu_nocbs=3-10 acpi=off apm=off"
 ```
+## aggressive config
+isolated cpu: 2~10
+```sh
+GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=10 nosoftlockup processor.max_cstate=0 intel_idle.max_cstate=0 intel_pstate=disable pcie_aspm.policy=performance noht transparent_hugepages=never isolcpus=3-10 irqaffinity=0-2 nohz_full=3-10 rcu_nocbs=3-10 acpi=off apm=off"
+```
+
 
 # DPDK in general
 [doc](https://doc.dpdk.org/guides/linux_gsg/index.html)   
