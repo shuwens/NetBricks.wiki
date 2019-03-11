@@ -10,6 +10,21 @@
 +  to check the speed of a PCI slot   
 `sudo lspci -s 01:00.1 -vv | grep LnkSta`
 
++ List of NUMA nodes  
+`ls /sys/devices/system/node/`
+  
++ List of CPU cores associated with each NUMA node   
+`cat /sys/devices/system/node/node0/cpu0/topology/core_id`
+
++ List of thread_siblings for each core   
+`cat /sys/devices/system/node/node0/cpu0/topology/core_siblings_list`
+
++ NUMA Node ID for network interfaces   
+ - Extract the numa node for the NIC from /sys/class/net/<interface name>/device/numa_node
+    
++ RAM available for each NUMA node   
+`cat /sys/class/net/eno1/device/numa_node`
+
 
 ## Reference
 
