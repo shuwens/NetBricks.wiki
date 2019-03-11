@@ -1,4 +1,7 @@
 # Ubuntu setup
+## BIOS
+[ovs dpdk recommend](http://docs.openvswitch.org/en/latest/intro/install/dpdk/{
+
 ## conservative config
 isolated cpu: 2~8
 ```sh
