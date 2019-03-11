@@ -15,6 +15,10 @@ GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=10 nos
 [doc](https://doc.dpdk.org/guides/linux_gsg/index.html)   
 [DPDK 17.08](https://doc.dpdk.org/guides-17.08/linux_gsg/index.html)
 
+### OVS DPDK
+[doc](https://github.com/openvswitch/ovs/blob/master/Documentation/intro/install/dpdk.rst)
+
+
 ### Linux drivers/kernel modules
 [DPDK doc-linux driver](https://doc.dpdk.org/guides/linux_gsg/linux_drivers.html) 
 
