@@ -2,12 +2,20 @@
 ## BIOS
 [ovs dpdk recommend](http://docs.openvswitch.org/en/latest/intro/install/dpdk/)
 
+## Config
+irqaffinity: 0-3   
+isolated cpu: 4-11
+```sh
+GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=10 nosoftlockup processor.max_cstate=0 intel_idle.max_cstate=0 intel_pstate=disable pcie_aspm.policy=performance noht transparent_hugepages=never isolcpus=4-11 irqaffinity=0-3 nohz_full=4-11 rcu_nocbs=4-11 acpi=off apm=off"
+```
+
 ## conservative config
 irqaffinity: 0-3   
 isolated cpu: 4-11
 ```sh
 GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=10 nosoftlockup processor.max_cstate=0 intel_idle.max_cstate=0 intel_pstate=disable pcie_aspm.policy=performance noht transparent_hugepages=never isolcpus=4-11 irqaffinity=0-3 nohz_full=4-11 rcu_nocbs=4-11 acpi=off apm=off"
 ```
+
 ## aggressive config
 isolated cpu: 2~10
 ```sh
