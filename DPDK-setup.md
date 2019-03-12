@@ -6,6 +6,10 @@
 GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=10 rcu_nocbs=4-11 rcu_nocb_poll=4 isolcpus=4-11 irqaffinity=0-3 nohz_full=0-3 noht"
 ```
 
+```sh
+GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=10 rcu_nocbs=4-11 rcu_nocb_poll=4 isolcpus=4-11 irqaffinity=0-3 nohz_full=0-3 noht processor.max_cstate=0 intel_idle.max_cstate=0 intel_pstate=disable"
+```
+
 ## Example 0: Config
 irqaffinity: 0-3   
 isolated cpu: 4-11
