@@ -2,7 +2,11 @@
 ## BIOS
 [ovs dpdk recommend](http://docs.openvswitch.org/en/latest/intro/install/dpdk/)
 
-## Config
+```sh
+GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=10 rcu_nocbs=4-11 rcu_nocb_poll=4 isolcpus=4-11 irqaffinity=0-3 nohz_full=0-3 noht"
+```
+
+## Example 0: Config
 irqaffinity: 0-3   
 isolated cpu: 4-11
 ```sh
@@ -15,6 +19,7 @@ isolated cpu: 4-11
 ```sh
 GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=10 nosoftlockup processor.max_cstate=0 intel_idle.max_cstate=0 intel_pstate=disable pcie_aspm.policy=performance noht transparent_hugepages=never isolcpus=4-11 irqaffinity=0-3 nohz_full=4-11 rcu_nocbs=4-11 acpi=off apm=off"
 ```
+
 ## Example 2: GENI 
 ```sh
 GRUB_CMDLINE_LINUX_DEFAULT="rcu_nocbs=1-4 rcu_nocb_poll=1 isolcpus=1-4 irqaffinity=0,5-11 nohz_full=1-4 highres=off tsc=perfect intel_iommu=on iommu=pt default_hugepagesz=2M hugepagesz=2M hugepages=4096 nmi_watchdog=0"
