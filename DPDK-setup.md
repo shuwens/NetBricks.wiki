@@ -14,12 +14,12 @@ GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=10 rcu
 ```sh
 GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=10 rcu_nocbs=4-11 rcu_nocb_poll=4 isolcpus=4-11 irqaffinity=0-3 nohz_full=0-3 noht processor.max_cstate=0 intel_idle.max_cstate=0 intel_pstate=disable nosoftlockup pcie_aspm.policy=performance transparent_hugepages=never apm=off"
 ```
-## Example 0: Config
-###  acpi=off is the one to blame
+## Example 0: working config from Nefeli
+###  acpi=off is the one to blame so let's get rid of it
 irqaffinity: 0-3   
 isolated cpu: 4-11
 ```sh
-GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=10 nosoftlockup processor.max_cstate=0 intel_idle.max_cstate=0 intel_pstate=disable pcie_aspm.policy=performance noht transparent_hugepages=never isolcpus=4-11 irqaffinity=0-3 nohz_full=4-11 rcu_nocbs=4-11 acpi=off apm=off"
+GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=10 nosoftlockup processor.max_cstate=0 intel_idle.max_cstate=0 intel_pstate=disable pcie_aspm.policy=performance noht transparent_hugepages=never isolcpus=4-11 irqaffinity=0-3 nohz_full=4-11 rcu_nocbs=4-11 apm=off"
 ```
 
 ## Example 1: conservative config from Nefeli
