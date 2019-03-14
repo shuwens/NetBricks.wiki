@@ -1,3 +1,7 @@
+# Running NetBricks
+
+### run netbricks on multi-core
+
 # Features
 
 ## Can we do dynamic loading in Rust (i.e., can we change crates at runtime)
