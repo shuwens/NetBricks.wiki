@@ -23,6 +23,7 @@ Running on node 0
 Receiving started
 Running 1 pipelines
 ```
+**dpdk mailing list** [warning "Invalid NUMA socket" is meaningless](http://mails.dpdk.org/archives/users/2017-December/002742.html)
 ### thread panic
 ```sh
 1.00 OVERALL RX 0.00 TX 0.00 FLOWS 0
