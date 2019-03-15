@@ -36,6 +36,7 @@ GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=10 nos
 [DPDK 17.08](https://doc.dpdk.org/guides-17.08/linux_gsg/index.html)
 ## NIC
 [I40E Poll Mode Driver](http://doc.dpdk.org/guides/nics/i40e.html)
+[Compiling and testing a PMD for a NIC](http://doc.dpdk.org/guides/nics/build_and_test.html#pmd-build-and-test)
 ### OVS DPDK
 [doc](https://github.com/openvswitch/ovs/blob/master/Documentation/intro/install/dpdk.rst)
 
