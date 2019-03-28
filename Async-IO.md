@@ -1,0 +1,12 @@
+[Rust async IO book](https://rust-lang.github.io/async-book/
+
+## related blogs
+[Zero-cost futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
+
+[Benchmark of different Async approaches in Rust](https://vorner.github.io/async-bench.html)
+
+[Web Framework Benchmarks](https://www.techempower.com/benchmarks/)
+
+[smoltcp bench](https://github.com/m-labs/smoltcp#examplesbenchmarkrs)
+
+[Penguins' Bryan Rust: Records three shots in return](https://www.cbssports.com/fantasy/hockey/news/penguins-bryan-rust-records-three-shots-in-return/)
