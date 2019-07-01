@@ -58,6 +58,16 @@ Issue [here](https://github.com/rust-lang/rfcs/pull/1358#issuecomment-217736851)
 clang 5.0 is fine
 but clang 6.0 and 7.0 will complain:
 
+## ToFix--Issue 5: xxx package update breaks Travis because of too many error messages. 
+**Description:** TBA
+
+**TODO:** We need to figure out the tradeoff here, i.e., should I update the internal impl etc because of the performance gain from the upgrade, or that we should skip it. 
+
+## ToFix--Issue 6: Deprecating FnBox
+**Description:** This will break the NetBricks build starting 2019/06/29 ([issue](https://github.com/rust-lang/rust/issues/28796)).
+
+**TODO:** Need to figure out if I want to change the impl.
+
 
 # Features
 
