@@ -103,3 +103,6 @@ CONFIG_RTE_KNI_KMOD=y
 ### DPDK 17.08
 [doc](https://doc.dpdk.org/guides/linux_gsg/index.html)
 
+### HT
+
+https://unix.stackexchange.com/questions/33450/checking-if-hyperthreading-is-enabled-or-not/33509#33509
