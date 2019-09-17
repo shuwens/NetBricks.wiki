@@ -1,4 +1,8 @@
 ## IO intensive app
+### Compression proxy
+
+https://medium.com/swlh/writing-a-proxy-in-rust-and-why-it-is-the-language-of-the-future-265d8bf7c6d2
+
 
 [internet-broadcasting-service](https://github.com/unpatched/internet-broadcasting-service)
 
