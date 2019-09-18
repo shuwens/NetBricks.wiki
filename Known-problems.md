@@ -1,5 +1,11 @@
 # Running NetBricks
 
+## FFI safe
+```sh
+warning: `extern` block uses type `u128` which is not FFI-safe: 128-bit integers don't currently have a known stable ABI
+    --> /home/jethros/dev/netbricks/target/release/build/e2d2-42204544dcf174cd/out/dpdk_bindings.rs:4133:18
+```
+
 ### run netbricks on multi-core
 ```sh
 Using master core 0
