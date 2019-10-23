@@ -1,7 +1,7 @@
 ## measurement on disk io
 
 ### SSD disk speed
-
+The disk read speed:
 ```
 jethros@tuco ~/dev/netbricks:dev> sudo /sbin/sysctl -w vm.drop_caches=3
 vm.drop_caches = 3
@@ -9,6 +9,9 @@ jethros@tuco ~/dev/netbricks:dev> dd if=tempfile of=/dev/null bs=1M count=1024
 1024+0 records in
 1024+0 records out
 1073741824 bytes (1.1 GB, 1.0 GiB) copied, 3.36393 s, 319 MB/s
+```
+The disk write speed:
+```
 jethros@tuco ~/dev/netbricks:dev> sync; dd if=/dev/zero of=tempfile bs=1M count=1024; sync
 1024+0 records in
 1024+0 records out
