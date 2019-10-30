@@ -46,3 +46,6 @@ PCI Vendor/Addr     :   8086:1583/01:00.0   8086:1583/01:00.1
 
 -- Pktgen Ver: 3.6.5 (DPDK 18.11.0)  Powered by DPDK  (pid:18977) -------------
 ```
+
+
+http://ftp.sunet.se/mirror/archive/ftp.sunet.se/pub/Linux/distributions/bifrost/seminars/workshop-2014-11-26/daniel-pktgen.pdf
