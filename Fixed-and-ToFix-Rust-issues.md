@@ -68,6 +68,8 @@ but clang 6.0 and 7.0 will complain:
 
 **TODO:** Need to figure out if I want to change the impl.
 
+https://stackoverflow.com/questions/53355265/how-can-i-only-show-warnings-if-there-are-no-errors
+
 
 # Features
 
