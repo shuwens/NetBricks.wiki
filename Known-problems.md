@@ -2,6 +2,8 @@
 
 https://rust-unofficial.github.io/too-many-lists/fifth-layout.html
 
+https://www.reddit.com/r/rust/comments/2muvqx/cloning_of_vectors_or_how_to_explicitly_copy_a/
+
 
 ## FFI safe
 ```sh
