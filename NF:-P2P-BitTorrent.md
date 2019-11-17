@@ -1,5 +1,7 @@
 ## measurement on disk io
 
+https://www.tecmint.com/add-new-disk-to-an-existing-linux/
+
 ### SSD disk speed
 The disk read speed:
 ```
