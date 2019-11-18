@@ -7,7 +7,7 @@ echo "8:0 10485760" > /sys/fs/cgroup/blkio/dpdk/blkio.throttle.write_bps_device
 
 script to add task to the cgroup
 ```sh
-for i in $(pgrep -w pvn-p2p); do echo $i > tasks; done
+for i in $(pgrep -w pvn-p2p); do echo $i > /sys/fs/cgroup/blkio/dpdk/tasks; done
 ```
 
 ## measurement on disk io
