@@ -1,8 +1,10 @@
 ## Enable random write instead of sequencial
 
-
 https://stackoverflow.com/questions/33192166/write-system-call-c-hdd-sequential-or-random-access
 
+turn off disk write cache
+
+https://stackoverflow.com/questions/20215516/disabling-disk-cache-in-linux
 ## measurement on disk io
 
 
