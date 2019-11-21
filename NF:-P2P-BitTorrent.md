@@ -1,3 +1,7 @@
+## Enable random write instead of sequencial
+
+
+https://stackoverflow.com/questions/33192166/write-system-call-c-hdd-sequential-or-random-access
 
 ## measurement on disk io
 
