@@ -1,3 +1,16 @@
+
+## measurement on disk io
+
+
+```ethstatus```
+
+iostat
+```sh
+iostat -d -m 1 100
+```
+
+https://www.tecmint.com/add-new-disk-to-an-existing-linux/
+
 ## Use linux cgroup to limit disk io
 script to setup io cgroup for dpdk
 ```sh
@@ -11,17 +24,6 @@ for i in $(pgrep -w pvn-p2p); do echo $i > /sys/fs/cgroup/blkio/dpdk/tasks; done
 ```
 
 
-## measurement on disk io
-
-
-```ethstatus```
-
-iostat
-```sh
-iostat -d -m 1 100
-```
-
-https://www.tecmint.com/add-new-disk-to-an-existing-linux/
 
 ### SSD disk speed
 The disk read speed:
