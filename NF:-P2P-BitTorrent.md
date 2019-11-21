@@ -10,6 +10,8 @@ script to add task to the cgroup
 for i in $(pgrep -w pvn-p2p); do echo $i > /sys/fs/cgroup/blkio/dpdk/tasks; done
 ```
 
+```ethstatus```
+
 iostat
 ```sh
 iostat -d -m 1 100
