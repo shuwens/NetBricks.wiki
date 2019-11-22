@@ -1,7 +1,9 @@
-## Disable write caching
+## Disable disk/page cache so that it will do a disk write directly
 
 ### cmd
 ```hdparm -W 0 /dev/sda```
+
+
 
 ### links
 
