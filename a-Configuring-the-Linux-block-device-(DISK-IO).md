@@ -3,6 +3,7 @@
 ### cmd
 ```hdparm -W 0 /dev/sda```
 
+https://unix.stackexchange.com/questions/34449/how-to-deliberately-fragment-a-file
 
 
 ### links
