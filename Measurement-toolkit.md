@@ -1,11 +1,34 @@
 ## Using eBPF to measure disk io and network latency
 
-### Disk 
-examples/tracing/bitehist.py: Block I/O size histogram. Examples.
+### Disk
 
 tools/biotop: Top for disks: Summarize block device I/O by process. Examples.
 
-tools/biosnoop: Trace block device I/O with PID and latency. Examples.
+### Network IO
+
+tools/solisten: Trace TCP socket listen. Examples.
+
+tools/tcpaccept: Trace TCP passive connections (accept()). Examples.
+
+tools/tcpconnect: Trace TCP active connections (connect()). Examples.
+
+tools/tcpconnlat: Trace TCP active connection latency (connect()). Examples.
+
+tools/tcpdrop: Trace kernel-based TCP packet drops with details. Examples.
+
+tools/tcplife: Trace TCP sessions and summarize lifespan. Examples.
+
+tools/tcpretrans: Trace TCP retransmits and TLPs. Examples.
+
+tools/tcpstates: Trace TCP session state changes with durations. Examples.
+
+tools/tcpsubnet: Summarize and aggregate TCP send by subnet. Examples.
+
+tools/tcptop: Summarize TCP send/recv throughput by host. Top for TCP. Examples.
+
+tools/tcptracer: Trace TCP established connections (connect(), accept(), close()). Examples.
+
+examples/networking/tunnel_monitor/: Efficiently monitor traffic flows. Example video.
 
 
 ## Measuring elapsed time
