@@ -2,11 +2,11 @@
 
 ### Disk
 
-tools/biotop: Top for disks: Summarize block device I/O by process. Examples.
+*tools/biotop*: Top for disks: Summarize block device I/O by process. Examples.
 
 ### Network IO
 
-tools/tcptop: Summarize TCP send/recv throughput by host. Top for TCP. Examples.
+*tools/tcptop*: Summarize TCP send/recv throughput by host. Top for TCP. Examples.
 
 tools/tcpdrop: Trace kernel-based TCP packet drops with details. Examples.
 
