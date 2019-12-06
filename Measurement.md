@@ -5,6 +5,20 @@
 #### m-better-w-groupby
 [src/nf.rs](https://github.com/jethrosun/NetBricks/blob/m-better-w-groupby/test/tls-validator/src/nf.rs)
 
+```
+pkt count 1100
+# of start ts: 12791, # of stop ts: 1000
+start to reset: avg processing time is 3.562315ms
+
+Pkt counters
+
+1
+1
+pkt counter 1: 12791
+pkt counter 2: 0
+pkt counter 6: 1000
+30.01 OVERALL RX 3413135.87 TX 3412570.66
+```
 
 #### m-verify-order-1
 [src/nf.rs](https://github.com/jethrosun/NetBricks/blob/m-verify-order-1/test/tls-validator/src/nf.rs)
