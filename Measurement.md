@@ -1,5 +1,11 @@
 ## Instrumentation and measurement
 
+### for measuring latency
+
+#### m-better-w-groupby
+[src/nf.rs](https://github.com/jethrosun/NetBricks/blob/m-better-w-groupby/test/tls-validator/src/nf.rs)
+
+
 #### m-verify-order-1
 [src/nf.rs](https://github.com/jethrosun/NetBricks/blob/m-verify-order-1/test/tls-validator/src/nf.rs)
 
