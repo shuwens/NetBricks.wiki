@@ -12,6 +12,35 @@
 #### m-verify-order-1-w-pc
 [src/nf.rs](https://github.com/jethrosun/NetBricks/blob/m-verify-order-1-w-pc/test/tls-validator/src/nf.rs)
 
+```sh
+
+After meta: Measurement started
+NUM_TO_IGNORE: 10000000, pkt_count: 10000000
+
+After tcph Measurement started
+NUM_TO_IGNORE: 10000000, pkt_count: 10000000
+
+Actual processing Measurement started
+NUM_TO_IGNORE: 10000000, pkt_count: 10000000
+pkt count 11000000
+# of start ts: 1000019, # of stop ts: 999999
+start to transform after meta: avg processing time is 1.461µs
+pkt count 11000000
+# of start ts: 1000019, # of stop ts: 999999
+start t0 after tcph: avg processing time is 2.79µs
+pkt count 11000000
+# of start ts: 1000019, # of stop ts: 999999
+start to after actural processing: avg processing time is 7.48µs
+
+Pkt counters
+
+pkt counter 1: 1001824
+pkt counter 2: 1001824
+pkt counter 3: 1000019
+pkt counter 4: 1000019
+pkt counter 5: 1000019
+pkt counter 6: 1000000
+```
 
 #### m-verify-order-2
 [src/nf.rs](https://github.com/jethrosun/NetBricks/blob/m-verify-order-2/test/tls-validator/src/nf.rs)
