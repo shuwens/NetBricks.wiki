@@ -3,6 +3,8 @@
 
 https://github.com/bjornua/transcode
 
+https://github.com/search?q=video+transcoder+language%3Arust&type=Code
+
 
 ## videos
 
