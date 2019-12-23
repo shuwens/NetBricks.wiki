@@ -1,5 +1,57 @@
 ## Instrumentation and measurement
 
+## CPU and memory
+
+https://linuxhint.com/check_memory_usage_process_linux/
+
+https://alvinalexander.com/linux/unix-linux-process-memory-sort-ps-command-cpu
+
+https://stackoverflow.com/questions/131303/how-to-measure-actual-memory-usage-of-an-application-or-process
+
+https://virtualthreads.blogspot.com/2006/02/understanding-memory-usage-on-linux.html
+
+https://stackoverflow.com/questions/22261452/finding-memory-usage-of-a-process-in-linux
+
+https://stackoverflow.com/questions/1221555/retrieve-cpu-usage-and-memory-usage-of-a-single-process-on-linux
+
+https://stackoverflow.com/questions/4802481/how-to-see-top-processes-sorted-by-actual-memory-usage
+
+https://stackoverflow.com/questions/774556/peak-memory-usage-of-a-linux-unix-process
+
+https://www.geeksforgeeks.org/tracing-memory-usage-linux/
+
+https://www.binarytides.com/linux-command-check-memory-usage/
+
+https://unix.stackexchange.com/questions/164653/actual-memory-usage-of-a-process
+
+https://unix.stackexchange.com/questions/554/how-to-monitor-cpu-memory-usage-of-a-single-process
+
+https://unix.stackexchange.com/questions/166558/how-to-check-which-process-is-using-most-memory
+
+https://unix.stackexchange.com/questions/334232/memory-consumption-of-process
+
+https://www.golinuxcloud.com/check-memory-usage-per-process-linux/
+
+https://www.linux.com/tutorials/5-commands-checking-memory-usage-linux/
+
+https://www.tecmint.com/find-linux-processes-memory-ram-cpu-usage/
+
+http://www.brendangregg.com/FlameGraphs/memoryflamegraphs.html
+
+https://www.circonus.com/2018/05/linux-system-monitoring-with-ebpf/
+
+https://www.collabora.com/news-and-blog/blog/2019/05/14/an-ebpf-overview-part-5-tracing-user-processes/
+
+https://jvns.ca/blog/2018/01/31/spying-on-a-ruby-process-s-memory-allocations/
+
+https://sematext.com/blog/linux-kernel-observability-ebpf/
+
+https://www.joyfulbikeshedding.com/blog/2019-01-31-full-system-dynamic-tracing-on-linux-using-ebpf-and-bpftrace.html
+
+https://www.nccgroup.trust/us/about-us/newsroom-and-events/blog/2019/march/ebpf-adventures-fiddling-with-the-linux-kernel-and-unix-domain-sockets/
+
+
+
 ### for measuring latency
 
 #### m-better-w-groupby
