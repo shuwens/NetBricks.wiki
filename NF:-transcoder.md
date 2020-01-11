@@ -19,3 +19,11 @@ https://test-videos.co.uk/bigbuckbunny/mp4-h264
 https://video.stackexchange.com/questions/25661/video-assets-to-test-transcode-quality
 
 https://www.its.bldrdoc.gov/vqeg/downloads.aspx
+
+# rust
+
+https://github.com/pcwalton/rust-media
+
+https://lib.rs/multimedia/encoding
+
+https://github.com/garkimasera/vlc-rs
