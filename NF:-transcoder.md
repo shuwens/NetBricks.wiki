@@ -29,3 +29,10 @@ https://lib.rs/multimedia/encoding
 https://github.com/garkimasera/vlc-rs
 
 https://github.com/twistedfall/opencv-rust
+
+https://github.com/soptikha2/video-summarizer
+
+# working
+
+https://github.com/image-rs/y4m
+
