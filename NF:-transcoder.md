@@ -32,6 +32,9 @@ https://github.com/twistedfall/opencv-rust
 
 https://github.com/soptikha2/video-summarizer
 
+https://github.com/martindisch/shepherd
+
+
 # working
 
 https://github.com/image-rs/y4m
