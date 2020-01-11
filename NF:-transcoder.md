@@ -27,3 +27,5 @@ https://github.com/pcwalton/rust-media
 https://lib.rs/multimedia/encoding
 
 https://github.com/garkimasera/vlc-rs
+
+https://github.com/twistedfall/opencv-rust
