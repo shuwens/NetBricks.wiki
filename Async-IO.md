@@ -6,6 +6,7 @@ https://docs.rs/tokio-threadpool/0.1.11/tokio_threadpool/
 
 https://docs.rs/futures-preview/0.3.0-alpha.19/futures/executor/index.html
 
+https://docs.rs/async-task/1.2.1/async_task/
 
 ## related blogs
 [Zero-cost futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
