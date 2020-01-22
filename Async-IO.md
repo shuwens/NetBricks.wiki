@@ -2,6 +2,11 @@
 
 https://levelup.gitconnected.com/explained-how-does-async-work-in-rust-c406f411b2e2
 
+https://docs.rs/tokio-threadpool/0.1.11/tokio_threadpool/
+
+https://docs.rs/futures-preview/0.3.0-alpha.19/futures/executor/index.html
+
+
 ## related blogs
 [Zero-cost futures in Rust](https://aturon.github.io/blog/2016/08/11/futures/)
 
