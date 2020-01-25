@@ -1,4 +1,22 @@
-# DPDK related
+## Cargo tools
+
+https://github.com/crev-dev/cargo-crev
+
+https://github.com/RustSec/cargo-audit
+
+https://github.com/xd009642/tarpaulin
+
+https://github.com/sfackler/cargo-tree
+
+https://github.com/kbknapp/cargo-outdated
+
+https://github.com/EmbarkStudios/cargo-deny
+
+https://github.com/est31/cargo-udeps
+
+https://github.com/holmgr/cargo-sweep
+
+## DPDK related
 
 ### Hardware check cheatsheet
 + To see a list of devices:   
