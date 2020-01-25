@@ -1,11 +1,11 @@
-# Running NetBricks
+## Running NetBricks
 
 https://rust-unofficial.github.io/too-many-lists/fifth-layout.html
 
 https://www.reddit.com/r/rust/comments/2muvqx/cloning_of_vectors_or_how_to_explicitly_copy_a/
 
 
-## FFI safe
+### FFI safe
 ```sh
 warning: `extern` block uses type `u128` which is not FFI-safe: 128-bit integers don't currently have a known stable ABI
     --> /home/jethros/dev/netbricks/target/release/build/e2d2-42204544dcf174cd/out/dpdk_bindings.rs:4133:18
@@ -42,4 +42,3 @@ thread '<unnamed>' panicked at 'called `Option::unwrap()` on a `None` value', sr
 note: Run with `RUST_BACKTRACE=1` environment variable to display a backtrace.
 ```
 
-## The first byte in the payload is missing???
