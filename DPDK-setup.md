@@ -9,6 +9,9 @@
 GRUB_CMDLINE_LINUX_DEFAULT="default_hugepagesz=1G hugepagesz=1G hugepages=16 nosoftlockup processor.max_cstate=0 intel_idle.max_cstate=0 intel_pstate=disable pcie_aspm.policy=performance noht transparent_hugepages=never isolcpus=2-6 irqaffinity=1 nohz_full=2-6 rcu_nocbs=2-6 apm=off"
 ```
 
+NOTE(jethrosun):
+Allocating hugepage size 20 on a 64G mem machine might cause extra problem.
+
 ## Example 0: working config from Nefeli
 ###  acpi=off is the one to blame so let's get rid of it
 irqaffinity: 0-3   
