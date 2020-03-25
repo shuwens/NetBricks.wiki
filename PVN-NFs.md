@@ -379,7 +379,7 @@ https://medium.com/swlh/writing-a-proxy-in-rust-and-why-it-is-the-language-of-th
 
 
 ## the rdr browsing trace
-
+```
 jethros@saul ~/traces>  tshark -r rdr-browsing-re.pcap  -qz "io,stat,0,COUNT(tcp.flags)tcp.flags==0x12" -z "io,stat,0,COUNT(http.request.method)http.request.method=="GET""
 
 =============================================================
@@ -409,3 +409,4 @@ jethros@saul ~/traces>  tshark -r rdr-browsing-re.pcap  -qz "io,stat,0,COUNT(tcp
 |------------------------|               |
 |   0.0 <> 243.1 |  2122 |               |
 ==========================================
+```
