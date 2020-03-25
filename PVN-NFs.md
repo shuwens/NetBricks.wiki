@@ -376,3 +376,36 @@ https://medium.com/swlh/writing-a-proxy-in-rust-and-why-it-is-the-language-of-th
 
 [video_transcoding](https://github.com/donmelton/video_transcoding)
 [video-transcoding-scripts](https://github.com/donmelton/video-transcoding-scripts)
+
+
+## the rdr browsing trace
+
+jethros@saul ~/traces>  tshark -r rdr-browsing-re.pcap  -qz "io,stat,0,COUNT(tcp.flags)tcp.flags==0x12" -z "io,stat,0,COUNT(http.request.method)http.request.method=="GET""
+
+=============================================================
+| IO Statistics                                             |
+|                                                           |
+| Duration: 243.1 secs                                      |
+| Interval: 243.1 secs                                      |
+|                                                           |
+| Col 1: COUNT(http.request.method)http.request.method==GET |
+|-----------------------------------------------------------|
+|                |1      |                                  |
+| Interval       | COUNT |                                  |
+|------------------------|                                  |
+|   0.0 <> 243.1 |    57 |                                  |
+=============================================================
+
+==========================================
+| IO Statistics                          |
+|                                        |
+| Duration: 243.1 secs                   |
+| Interval: 243.1 secs                   |
+|                                        |
+| Col 1: COUNT(tcp.flags)tcp.flags==0x12 |
+|----------------------------------------|
+|                |1      |               |
+| Interval       | COUNT |               |
+|------------------------|               |
+|   0.0 <> 243.1 |  2122 |               |
+==========================================
