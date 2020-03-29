@@ -1,3 +1,124 @@
+## RDR proxy
+spawning too many headless browser...
+```sh
+Receiving started
+thread 'sched-5' panicked at 'called `Result::unwrap()` on an `Err` value: Os { code: 1, kind: PermissionDenied, message: "Operation not permitted" }
+
+   0: <failure::backtrace::Backtrace as core::default::Default>::default
+             at /home/jethros/.cargo/registry/src/github.com-1ecc6299db9ec823/failure-0.1.7/src/backtrace/internal.rs:46
+   1: headless_chrome::browser::process::Process::start_process
+   2: headless_chrome::browser::process::Process::new
+   3: pvn_rdr_transform_app::nf::rdr
+             at /home/jethros/.cargo/git/checkouts/rust-headless-chrome-64aacc558fc60af2/a32ed87/src/browser/mod.rs:82
+   4: <alloc::vec::Vec<T> as core::iter::traits::collect::FromIterator<T>>::from_iter
+             at test/app-rdr_t/src/main.rs:47
+      core::iter::traits::iterator::Iterator::collect
+             at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libcore/iter/traits/iterator.rs:1659
+      pvn_rdr_transform_app::rdr_proxy_test
+             at test/app-rdr_t/src/main.rs:45
+   5: e2d2::scheduler::context::NetBricksContext::add_pipeline_to_run::{{closure}}
+   6: e2d2::scheduler::standalone_scheduler::StandaloneScheduler::handle_request
+             at framework/src/scheduler/standalone_scheduler.rs:95
+   7: e2d2::scheduler::context::NetBricksContext::start_scheduler::{{closure}}
+             at framework/src/scheduler/standalone_scheduler.rs:118
+      std::sys_common::backtrace::__rust_begin_short_backtrace
+             at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libstd/sys_common/backtrace.rs:130
+   8: std::thread::Builder::spawn_unchecked::{{closure}}::{{closure}}
+             at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libstd/thread/mod.rs:475
+      <std::panic::AssertUnwindSafe<F> as core::ops::function::FnOnce<()>>::call_once
+             at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libstd/panic.rs:318
+      std::panicking::try::do_call
+             at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libstd/panicking.rs:331
+      std::panicking::try
+             at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libstd/panicking.rs:274
+      std::panic::catch_unwind
+             at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libstd/panic.rs:394
+      std::thread::Builder::spawn_unchecked::{{closure}}
+             at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libstd/thread/mod.rs:474
+      core::ops::function::FnOnce::call_once{{vtable.shim}}
+             at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libcore/ops/function.rs:232
+   9: <alloc::boxed::Box<F> as core::ops::function::FnOnce<A>>::call_once
+             at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/liballoc/boxed.rs:1017
+  10: <alloc::boxed::Box<F> as core::ops::function::FnOnce<A>>::call_once
+             at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/liballoc/boxed.rs:1017
+      std::sys_common::thread::start_thread
+             at src/libstd/sys_common/thread.rs:13
+      std::sys::unix::thread::Thread::new::thread_start
+             at src/libstd/sys/unix/thread.rs:80
+  11: start_thread
+  12: __clone
+', test/app-rdr_t/src/nf.rs:55:23
+stack backtrace:
+   0:     0x55555577ebeb - backtrace::backtrace::libunwind::trace::h8ac7b6ec69387d92
+                               at /cargo/registry/src/github.com-1ecc6299db9ec823/backtrace-0.3.45/src/backtrace/libunwind.rs:86
+   1:     0x55555577ebeb - backtrace::backtrace::trace_unsynchronized::h52e23d5def56c96d
+                               at /cargo/registry/src/github.com-1ecc6299db9ec823/backtrace-0.3.45/src/backtrace/mod.rs:66
+   2:     0x55555577ebeb - std::sys_common::backtrace::_print_fmt::h15ed2362e9ccd2a1
+                               at src/libstd/sys_common/backtrace.rs:78
+   3:     0x55555577ebeb - <std::sys_common::backtrace::_print::DisplayBacktrace as core::fmt::Display>::fmt::h41f699e6bf24dadd
+                               at src/libstd/sys_common/backtrace.rs:59
+   4:     0x555555604f8c - core::fmt::write::hd0bcc8c62ff6b7a7
+                               at src/libcore/fmt/mod.rs:1069
+   5:     0x55555577e321 - std::io::Write::write_fmt::hb48820ae2393c84b
+                               at src/libstd/io/mod.rs:1427
+   6:     0x55555577de73 - std::sys_common::backtrace::_print::h2be62896807550d2
+                               at src/libstd/sys_common/backtrace.rs:62
+   7:     0x55555577de73 - std::sys_common::backtrace::print::hf7ae942ef2de419d
+                               at src/libstd/sys_common/backtrace.rs:49
+   8:     0x55555577de73 - std::panicking::default_hook::{{closure}}::h44b5e5560f225767
+                               at src/libstd/panicking.rs:198
+   9:     0x55555577d499 - std::panicking::default_hook::h9b61628334f056c5
+                               at src/libstd/panicking.rs:218
+  10:     0x55555577d499 - std::panicking::rust_panic_with_hook::h1fdc57c433270b4b
+                               at src/libstd/panicking.rs:511
+  11:     0x55555577d038 - rust_begin_unwind
+                               at src/libstd/panicking.rs:419
+  12:     0x5555556032b0 - core::panicking::panic_fmt::h2f1dd5e65f940408
+                               at src/libcore/panicking.rs:111
+  13:     0x5555556091e2 - core::option::expect_none_failed::h320a464854808d98
+                               at src/libcore/option.rs:1268
+  14:     0x5555555ddd6d - pvn_rdr_transform_app::nf::rdr::h33fd8d7c7b7b644b
+                               at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libcore/result.rs:1003
+  15:     0x5555555cde21 - <alloc::vec::Vec<T> as core::iter::traits::collect::FromIterator<T>>::from_iter::he5fc387d46289879
+                               at test/app-rdr_t/src/main.rs:47
+  16:     0x5555555cde21 - core::iter::traits::iterator::Iterator::collect::hcf812174eb527cc4
+                               at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libcore/iter/traits/iterator.rs:1659
+  17:     0x5555555cde21 - pvn_rdr_transform_app::rdr_proxy_test::h5bcb7ba811dbe839
+                               at test/app-rdr_t/src/main.rs:45
+  18:     0x5555555aa5c6 - e2d2::scheduler::context::NetBricksContext::add_pipeline_to_run::{{closure}}::hf31608a8467e9806
+  19:     0x5555555c87fb - e2d2::scheduler::standalone_scheduler::StandaloneScheduler::handle_request::h7034ab9b40f80153
+                               at framework/src/scheduler/standalone_scheduler.rs:95
+  20:     0x5555555cfc1a - e2d2::scheduler::context::NetBricksContext::start_scheduler::{{closure}}::h220c8ffdddbcf6d3
+                               at framework/src/scheduler/standalone_scheduler.rs:118
+  21:     0x5555555cfc1a - std::sys_common::backtrace::__rust_begin_short_backtrace::hf9c33978107cfc0f
+                               at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libstd/sys_common/backtrace.rs:130
+  22:     0x5555556e7070 - std::thread::Builder::spawn_unchecked::{{closure}}::{{closure}}::h9a144dc4cc3223da
+                               at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libstd/thread/mod.rs:475
+  23:     0x5555556e7070 - <std::panic::AssertUnwindSafe<F> as core::ops::function::FnOnce<()>>::call_once::haeeac5dd839b12c8
+                               at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libstd/panic.rs:318
+  24:     0x5555556e7070 - std::panicking::try::do_call::h7cc86abb197e6dd4
+                               at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libstd/panicking.rs:331
+  25:     0x5555556e7070 - std::panicking::try::h3457ae23239dad03
+                               at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libstd/panicking.rs:274
+  26:     0x5555556e7070 - std::panic::catch_unwind::h0782427a3be659d6
+                               at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libstd/panic.rs:394
+  27:     0x5555556e7070 - std::thread::Builder::spawn_unchecked::{{closure}}::h12ef51dfb911ada1
+                               at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libstd/thread/mod.rs:474
+  28:     0x5555556e7070 - core::ops::function::FnOnce::call_once{{vtable.shim}}::h9392c325cf4f85fc
+                               at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/libcore/ops/function.rs:232
+  29:     0x55555578f91f - <alloc::boxed::Box<F> as core::ops::function::FnOnce<A>>::call_once::he430a6894c2b20e9
+                               at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/liballoc/boxed.rs:1017
+  30:     0x555555792aa3 - <alloc::boxed::Box<F> as core::ops::function::FnOnce<A>>::call_once::h029952ec4742e6b3
+                               at /rustc/38114ff16e7856f98b2b4be7ab4cd29b38bed59a/src/liballoc/boxed.rs:1017
+  31:     0x555555792aa3 - std::sys_common::thread::start_thread::h27ffb6aa3b5f68c5
+                               at src/libstd/sys_common/thread.rs:13
+  32:     0x555555792aa3 - std::sys::unix::thread::Thread::new::thread_start::h27466b8f06c168c0
+                               at src/libstd/sys/unix/thread.rs:80
+  33:     0x7ffff6bde6db - start_thread
+  34:     0x7ffff66ef88f - __clone
+  35:                0x0 - <unknown>
+^C⏎                                                                                                                                                                        
+```
 
 
 ### FFI safe
