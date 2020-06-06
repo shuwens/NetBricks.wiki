@@ -1,3 +1,13 @@
+
+<!-- vim-markdown-toc GitLab -->
+
+* [Cargo tools](#cargo-tools)
+* [DPDK related](#dpdk-related)
+	* [Hardware check cheatsheet](#hardware-check-cheatsheet)
+* [Reference](#reference)
+
+<!-- vim-markdown-toc -->
+
 ## Cargo tools
 
 https://github.com/crev-dev/cargo-crev
