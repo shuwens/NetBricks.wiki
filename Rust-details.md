@@ -69,3 +69,13 @@ https://doc.rust-lang.org/1.1.0/test/stats/trait.Stats.html#tymethod.percentile
 https://docs.rs/hdrsample/6.0.4/hdrsample/
 
 https://docs.rs/staccato/0.1.9/staccato/
+
+# Docker rust crate
+
+https://github.com/eldesh/dockworker/
+
+https://gitlab.com/kblobr/rust-docker
+
+https://github.com/fussybeaver/bollard
+
+https://github.com/softprops/shiplift
