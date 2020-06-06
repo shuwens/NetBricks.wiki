@@ -1,3 +1,44 @@
+
+<!-- vim-markdown-toc GitLab -->
+
+* [DPDK setup](#dpdk-setup)
+* [Ubuntu setup](#ubuntu-setup)
+	* [BIOS](#bios)
+	* [PVN setup](#pvn-setup)
+		* [Experiments](#experiments)
+			* [tuco](#tuco)
+			* [saul](#saul)
+	* [Example 0: working config from Nefeli](#example-0-working-config-from-nefeli)
+		* [acpi=off is the one to blame so let's get rid of it](#acpioff-is-the-one-to-blame-so-lets-get-rid-of-it)
+	* [Example 1: conservative config from Nefeli](#example-1-conservative-config-from-nefeli)
+	* [Example 2: GENI](#example-2-geni)
+	* [Example 3: GENI 2](#example-3-geni-2)
+	* [Example 4: aggressive config](#example-4-aggressive-config)
+* [DPDK in general](#dpdk-in-general)
+	* [NIC](#nic)
+		* [OVS DPDK](#ovs-dpdk)
+		* [Linux drivers/kernel modules](#linux-driverskernel-modules)
+	* [huge page size](#huge-page-size)
+		* [other hugepage example setup](#other-hugepage-example-setup)
+	* [DPDK performance tuning and Tuned](#dpdk-performance-tuning-and-tuned)
+		* [NUMA](#numa)
+		* [vimdiff common_linuxapp-17.08 common_linuxapp-17.08.container](#vimdiff-common_linuxapp-1708-common_linuxapp-1708container)
+		* [DPDK 2.2.x](#dpdk-22x)
+		* [DPDK 17.08](#dpdk-1708)
+		* [HT](#ht)
+	* [1. Build NetBricks](#1-build-netbricks)
+	* [2. DPDK setup](#2-dpdk-setup)
+		* [WIP--Node 1 (marshall):](#wip-node-1-marshall)
+		* [WIP--Node 2 (mathers):](#wip-node-2-mathers)
+	* [Performance tuning](#performance-tuning)
+	* [NetBricks server hardware setup](#netbricks-server-hardware-setup)
+* [Disk IO](#disk-io)
+	* [Disable disk/page cache so that it will do a disk write directly](#disable-diskpage-cache-so-that-it-will-do-a-disk-write-directly)
+		* [cmd](#cmd)
+		* [links](#links)
+
+<!-- vim-markdown-toc -->
+
 # DPDK setup
 
 # Ubuntu setup
@@ -170,7 +211,10 @@ Cores:
 ## Disable disk/page cache so that it will do a disk write directly
 
 ### cmd
-```hdparm -W 0 /dev/sda```
+
+```bash
+hdparm -W 0 /dev/sda
+```
 
 https://unix.stackexchange.com/questions/34449/how-to-deliberately-fragment-a-file
 
@@ -180,4 +224,3 @@ https://unix.stackexchange.com/questions/34449/how-to-deliberately-fragment-a-fi
 [SO1](https://stackoverflow.com/questions/20215516/disabling-disk-cache-in-linux) 
 [SO2](https://stackoverflow.com/questions/33192166/write-system-call-c-hdd-sequential-or-random-access)
 [SO3](https://unix.stackexchange.com/questions/30286/can-i-configure-my-linux-system-for-more-aggressive-file-system-caching)
-
