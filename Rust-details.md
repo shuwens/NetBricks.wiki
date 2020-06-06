@@ -1,3 +1,14 @@
+
+<!-- vim-markdown-toc GitLab -->
+
+* [Threading](#threading)
+* [Async IO](#async-io)
+	* [related blogs](#related-blogs)
+* [Rust and memory alloc](#rust-and-memory-alloc)
+* [Stat crate in Rust](#stat-crate-in-rust)
+* [Docker rust crate](#docker-rust-crate)
+
+<!-- vim-markdown-toc -->
 # Threading
 Related to threading in Rust and core affinity
 
