@@ -1,3 +1,35 @@
+
+<!-- vim-markdown-toc GitLab -->
+
+* [Transcoder](#transcoder)
+	* [rust crate](#rust-crate)
+	* [videos](#videos)
+	* [rust crates](#rust-crates)
+	* [working crate](#working-crate)
+* [P2P downloader](#p2p-downloader)
+	* [Enable random write instead of sequencial](#enable-random-write-instead-of-sequencial)
+	* [measurement on disk io](#measurement-on-disk-io)
+		* [iostat](#iostat)
+	* [Use linux cgroup to limit disk io](#use-linux-cgroup-to-limit-disk-io)
+		* [SSD disk speed](#ssd-disk-speed)
+	* [rust lib](#rust-lib)
+* [TLS validator](#tls-validator)
+	* [NetBricks impl](#netbricks-impl)
+		* [Example 1: ingraind TLS: w/eBPF ingraind](#example-1-ingraind-tls-webpf-ingraind)
+		* [TLS certs validation](#tls-certs-validation)
+		* [Rust lib](#rust-lib-1)
+			* [Very simple TLS client](#very-simple-tls-client)
+		* [DNS mapping validation](#dns-mapping-validation)
+			* [Rust lib](#rust-lib-2)
+		* [Detect malware in network and block them](#detect-malware-in-network-and-block-them)
+* [RDR proxy](#rdr-proxy)
+	* [Rust impl](#rust-impl)
+	* [Blog](#blog)
+	* [IO intensive app](#io-intensive-app)
+		* [Compression proxy](#compression-proxy)
+	* [the rdr browsing trace](#the-rdr-browsing-trace)
+
+<!-- vim-markdown-toc -->
 # Transcoder
 ## rust crate
 
@@ -57,9 +89,11 @@ https://stackoverflow.com/questions/20215516/disabling-disk-cache-in-linux
 https://unix.stackexchange.com/questions/30286/can-i-configure-my-linux-system-for-more-aggressive-file-system-caching
 
 ## measurement on disk io
-```ethstatus```
+```bash
+ethstatus
+```
 
-iostat
+### iostat
 ```sh
 iostat -d -m 1 100
 ```
@@ -82,7 +116,7 @@ for i in $(pgrep -w pvn-p2p); do echo $i > /sys/fs/cgroup/blkio/dpdk/tasks; done
 
 ### SSD disk speed
 The disk read speed:
-```
+```bash
 jethros@tuco ~/dev/netbricks:dev> sudo /sbin/sysctl -w vm.drop_caches=3
 vm.drop_caches = 3
 jethros@tuco ~/dev/netbricks:dev> dd if=tempfile of=/dev/null bs=1M count=1024
@@ -91,7 +125,7 @@ jethros@tuco ~/dev/netbricks:dev> dd if=tempfile of=/dev/null bs=1M count=1024
 1073741824 bytes (1.1 GB, 1.0 GiB) copied, 3.36393 s, 319 MB/s
 ```
 The disk write speed:
-```
+```bash
 jethros@tuco ~/dev/netbricks:dev> sync; dd if=/dev/zero of=tempfile bs=1M count=1024; sync
 1024+0 records in
 1024+0 records out
@@ -157,7 +191,7 @@ https://docs.rs/rustls/0.15.2/src/rustls/client/mod.rs.html#522
 * [native-tls](https://github.com/sfackler/rust-native-tls) ([native-tls doc](https://docs.rs/native-tls/0.2.2/native_tls/)): more depend on the platform?
 
 #### Very simple TLS client
-```
+```bash
 [15:20] jethros@jethros.dev ~/tmp/rustls (master *%) $ ./target/debug/examples/tlsclient --verbose  google.com
 Makeing config
 Enabling Certificate Transparency!
@@ -379,7 +413,8 @@ https://medium.com/swlh/writing-a-proxy-in-rust-and-why-it-is-the-language-of-th
 
 
 ## the rdr browsing trace
-```
+
+```bash
 jethros@saul ~/traces>  tshark -r rdr-browsing-re.pcap  -qz "io,stat,0,COUNT(tcp.flags)tcp.flags==0x12" -z "io,stat,0,COUNT(http.request.method)http.request.method=="GET""
 
 =============================================================
