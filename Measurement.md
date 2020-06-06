@@ -1,3 +1,20 @@
+
+<!-- vim-markdown-toc GitLab -->
+
+* [Instrumentation and measurement](#instrumentation-and-measurement)
+* [CPU and memory](#cpu-and-memory)
+	* [for measuring latency](#for-measuring-latency)
+		* [m-better-w-groupby](#m-better-w-groupby)
+		* [m-verify-order-1](#m-verify-order-1)
+		* [m-verify-order-1-w-pc](#m-verify-order-1-w-pc)
+		* [m-verify-order-2](#m-verify-order-2)
+		* [m-verify-order-excessive](#m-verify-order-excessive)
+* [Using eBPF to measure disk io and network latency](#using-ebpf-to-measure-disk-io-and-network-latency)
+	* [Disk](#disk)
+	* [Network IO](#network-io)
+* [Measuring elapsed time](#measuring-elapsed-time)
+
+<!-- vim-markdown-toc -->
 ## Instrumentation and measurement
 
 ## CPU and memory
