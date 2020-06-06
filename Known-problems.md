@@ -1,3 +1,28 @@
+
+<!-- vim-markdown-toc GitLab -->
+
+	* [RDR proxy](#rdr-proxy)
+		* [FFI safe](#ffi-safe)
+	* [Running NetBricks](#running-netbricks)
+		* [run netbricks on multi-core](#run-netbricks-on-multi-core)
+		* [NUMA socket setup](#numa-socket-setup)
+		* [thread panic](#thread-panic)
+	* [Issue 1: alloc::Opaque issue](#issue-1-allocopaque-issue)
+	* [Issue 2: packed type](#issue-2-packed-type)
+		* [However](#however)
+		* [packed and align](#packed-and-align)
+	* [Issue 3: features](#issue-3-features)
+	* [Issue 4: LLVM/Clang](#issue-4-llvmclang)
+	* [ToFix--Issue 5: xxx package update breaks Travis because of too many error messages.](#tofix-issue-5-xxx-package-update-breaks-travis-because-of-too-many-error-messages)
+	* [ToFix--Issue 6: Deprecating FnBox](#tofix-issue-6-deprecating-fnbox)
+* [Features](#features)
+	* [Can we do dynamic loading in Rust (i.e., can we change crates at runtime)](#can-we-do-dynamic-loading-in-rust-ie-can-we-change-crates-at-runtime)
+	* [Valgrind](#valgrind)
+		* [Using massif with valgrind](#using-massif-with-valgrind)
+		* [Using valgrind](#using-valgrind)
+
+<!-- vim-markdown-toc -->
+
 ## RDR proxy
 spawning too many headless browser...
 ```sh
@@ -262,14 +287,14 @@ https://stackoverflow.com/questions/53355265/how-can-i-only-show-warnings-if-the
 
 ### Using massif with valgrind
 
-```
+```bash
 sudo valgrind --tool=massif  env PATH="$PATH" LD_LIBRARY_PATH="$LD_LIBRARY_PATH" LD_PRELOAD="$LD_PRELOAD" \
     $executable "$@"
 ```
 
 ### Using valgrind
 
-```
+```bash
 sudo valgrind --tool=callgrind --trace-children=yes env PATH="$PATH" LD_LIBRARY_PATH="$LD_LIBRARY_PATH" LD_PRELOAD="$LD_PRELOAD" \
     $executable "$@"
 ```
