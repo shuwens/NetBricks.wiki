@@ -22,6 +22,13 @@
 
 <!-- vim-markdown-toc -->
 
+## DPDK issues
+
+using later Linux version will incur the 
+```bash
+error: this statement may fall through [-Werror=implicit-fallthrough=]
+```
+
 ## RDR proxy
 spawning too many headless browser...
 ```sh
