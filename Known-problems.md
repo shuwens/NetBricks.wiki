@@ -1,30 +1,31 @@
 <!-- vim-markdown-toc GitLab -->
 
-	* [RDR proxy](#rdr-proxy)
-		* [FFI safe](#ffi-safe)
-	* [Running NetBricks](#running-netbricks)
-		* [run netbricks on multi-core](#run-netbricks-on-multi-core)
-		* [NUMA socket setup](#numa-socket-setup)
-		* [thread panic](#thread-panic)
-	* [Issue 1: alloc::Opaque issue](#issue-1-allocopaque-issue)
-	* [Issue 2: packed type](#issue-2-packed-type)
-		* [However](#however)
-		* [packed and align](#packed-and-align)
-	* [Issue 3: features](#issue-3-features)
-	* [Issue 4: LLVM/Clang](#issue-4-llvmclang)
-	* [ToFix--Issue 5: xxx package update breaks Travis because of too many error messages.](#tofix-issue-5-xxx-package-update-breaks-travis-because-of-too-many-error-messages)
-	* [ToFix--Issue 6: Deprecating FnBox](#tofix-issue-6-deprecating-fnbox)
+* [DPDK issues](#dpdk-issues)
+* [RDR proxy](#rdr-proxy)
+        * [FFI safe](#ffi-safe)
+* [Running NetBricks](#running-netbricks)
+        * [run netbricks on multi-core](#run-netbricks-on-multi-core)
+        * [NUMA socket setup](#numa-socket-setup)
+        * [thread panic](#thread-panic)
+* [Issue 1: alloc::Opaque issue](#issue-1-allocopaque-issue)
+* [Issue 2: packed type](#issue-2-packed-type)
+        * [However](#however)
+        * [packed and align](#packed-and-align)
+* [Issue 3: features](#issue-3-features)
+* [Issue 4: LLVM/Clang](#issue-4-llvmclang)
+* [ToFix--Issue 5: xxx package update breaks Travis because of too many error messages.](#tofix-issue-5-xxx-package-update-breaks-travis-because-of-too-many-error-messages)
+* [ToFix--Issue 6: Deprecating FnBox](#tofix-issue-6-deprecating-fnbox)
 * [Features](#features)
-	* [Can we do dynamic loading in Rust (i.e., can we change crates at runtime)](#can-we-do-dynamic-loading-in-rust-ie-can-we-change-crates-at-runtime)
-	* [Valgrind](#valgrind)
-		* [Using massif with valgrind](#using-massif-with-valgrind)
-		* [Using valgrind](#using-valgrind)
+        * [Can we do dynamic loading in Rust (i.e., can we change crates at runtime)](#can-we-do-dynamic-loading-in-rust-ie-can-we-change-crates-at-runtime)
+        * [Valgrind](#valgrind)
+        * [Using massif with valgrind](#using-massif-with-valgrind)
+        * [Using valgrind](#using-valgrind)
 
 <!-- vim-markdown-toc -->
 
 ## DPDK issues
 
-using later Linux version will incur the 
+using later Linux version will incur the
 ```bash
 error: this statement may fall through [-Werror=implicit-fallthrough=]
 ```
@@ -148,7 +149,7 @@ stack backtrace:
   33:     0x7ffff6bde6db - start_thread
   34:     0x7ffff66ef88f - __clone
   35:                0x0 - <unknown>
-^C⏎                                                                                                                                                                        
+^C⏎
 ```
 
 
@@ -256,10 +257,10 @@ Issue [here](https://github.com/rust-lang/rfcs/pull/1358#issuecomment-217736851)
 clang 5.0 is fine
 but clang 6.0 and 7.0 will complain:
 
-## ToFix--Issue 5: xxx package update breaks Travis because of too many error messages. 
+## ToFix--Issue 5: xxx package update breaks Travis because of too many error messages.
 **Description:** TBA
 
-**TODO:** We need to figure out the tradeoff here, i.e., should I update the internal impl etc because of the performance gain from the upgrade, or that we should skip it. 
+**TODO:** We need to figure out the tradeoff here, i.e., should I update the internal impl etc because of the performance gain from the upgrade, or that we should skip it.
 
 ## ToFix--Issue 6: Deprecating FnBox
 **Description:** This will break the NetBricks build starting 2019/06/29 ([issue](https://github.com/rust-lang/rust/issues/28796)).
@@ -269,9 +270,9 @@ but clang 6.0 and 7.0 will complain:
 https://stackoverflow.com/questions/53355265/how-can-i-only-show-warnings-if-there-are-no-errors
 
 
-# Features
+## Features
 
-## Can we do dynamic loading in Rust (i.e., can we change crates at runtime)
+### Can we do dynamic loading in Rust (i.e., can we change crates at runtime)
 
 [Dynamic Loading & Plugins](https://michael-f-bryan.github.io/rust-ffi-guide/dynamic_loading.html#dynamic-loading--plugins)
 
@@ -287,7 +288,7 @@ https://stackoverflow.com/questions/53355265/how-can-i-only-show-warnings-if-the
 
 [rust github: get dynamic loading working](https://github.com/rust-lang/rust/issues/458)
 
-## Valgrind
+### Valgrind
 
 [valgrind guide from Peloton](https://github.com/cmu-db/peloton/wiki/Valgrind)
 
