@@ -33,7 +33,13 @@ error: this statement may fall through [-Werror=implicit-fallthrough=]
 ## Cargo compiler issues
 
 Later nightly compiler will not cache compiled dependency in workspaces, could try https://github.com/mozilla/sccache
+```bash
+cargo install sccache
+```
 
+And then add this to the `Cargo.toml`
+```bash
+```
 ## RDR proxy
 spawning too many headless browser...
 ```sh
