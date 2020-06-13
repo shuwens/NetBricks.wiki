@@ -32,7 +32,7 @@ error: this statement may fall through [-Werror=implicit-fallthrough=]
 
 ## Cargo compiler issues
 
-Later nightly compiler will not cache compiled dependency in workspaces, could try https://github.com/mozilla/sccache
+Later nightly compiler will not cache compiled dependency in workspaces, could try https://github.com/mozilla/sccache, https://doc.rust-lang.org/cargo/guide/build-cache.html
 ```bash
 cargo install sccache
 ```
