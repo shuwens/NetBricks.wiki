@@ -30,6 +30,10 @@ using later Linux version will incur the
 error: this statement may fall through [-Werror=implicit-fallthrough=]
 ```
 
+## Cargo compiler issues
+
+Later nightly compiler will not cache compiled dependency in workspaces, could try https://github.com/mozilla/sccache
+
 ## RDR proxy
 spawning too many headless browser...
 ```sh
