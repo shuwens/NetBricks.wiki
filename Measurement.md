@@ -17,9 +17,24 @@
 <!-- vim-markdown-toc -->
 ## Instrumentation and measurement
 
-## top or htop
+## top
 
 https://askubuntu.com/questions/56266/how-to-log-memory-and-cpu-usage-of-an-application
+
+https://askubuntu.com/questions/923922/how-to-save-cpu-logs-or-gpu-usage-values
+
+https://stackoverflow.com/questions/29845711/limit-top-command-to-only-display-top-x-processes-on-command-line
+
+https://stackoverflow.com/questions/46129404/linux-terminal-take-screenshot-of-top-command-and-email-it
+
+## htop
+
+https://stackoverflow.com/questions/57252196/i-am-copying-htop-output-to-a-txt-file-but-it-does-not-copy-the-full-command
+
+
+## else
+
+https://askubuntu.com/questions/726333/how-to-save-htop-output-to-file
 
 https://askubuntu.com/questions/726333/how-to-save-htop-output-to-file
 
