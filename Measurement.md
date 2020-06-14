@@ -17,6 +17,14 @@
 <!-- vim-markdown-toc -->
 ## Instrumentation and measurement
 
+## top or htop
+
+https://askubuntu.com/questions/56266/how-to-log-memory-and-cpu-usage-of-an-application
+
+https://askubuntu.com/questions/726333/how-to-save-htop-output-to-file
+
+https://coderwall.com/p/ej7bqq/log-memory-usage-per-second-or-minute-on-linux
+
 ## CPU and memory
 
 https://linuxhint.com/check_memory_usage_process_linux/
