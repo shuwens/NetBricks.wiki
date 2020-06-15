@@ -30,6 +30,19 @@ using later Linux version will incur the
 error: this statement may fall through [-Werror=implicit-fallthrough=]
 ```
 
+https://github.com/intel/linux-sgx-driver/issues/97
+
+https://askubuntu.com/questions/851433/kernel-doesnt-support-pic-mode-for-compiling
+
+https://askubuntu.com/questions/1064656/cc1-error-code-model-kernel-does-not-support-pic-mode
+
+https://github.com/rburkholder/vagrant/blob/master/bldkrnlpkg/buildkrnl.sh
+
+https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=841420
+
+https://unix.stackexchange.com/questions/319761/cannot-compile-kernel-error-kernel-does-not-support-pic-mode/319830
+
+
 ## compiler NetBricks
 
 Only works on Ubuntu kernel 4, Ubuntu kernel 5 will incur this error: `code model kernel does not support PIC mode`
