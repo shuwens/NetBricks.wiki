@@ -30,6 +30,10 @@ using later Linux version will incur the
 error: this statement may fall through [-Werror=implicit-fallthrough=]
 ```
 
+## compiler NetBricks
+
+Only works on Ubuntu kernel 4, Ubuntu kernel 5 will incur this error: `code model kernel does not support PIC mode`
+
 ## Cargo compiler issues
 
 Later nightly compiler will not cache compiled dependency in workspaces, could try https://github.com/mozilla/sccache, https://doc.rust-lang.org/cargo/guide/build-cache.html
