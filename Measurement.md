@@ -192,6 +192,29 @@ https://www.cyberciti.biz/tips/linux-investigate-sockets-network-connections.htm
 
 https://linuxhint.com/send_receive_udp_packets_linux_cli/
 
+### net io
+
+iftop
+
+nethogs
+
+iptraf-ng
+
+sar: https://askubuntu.com/questions/257263/how-to-display-network-traffic-in-the-terminal
+
+ifstat
+
+iftop 
+
+glances
+
+slurm
+
+nettop: https://askubuntu.com/questions/333921/list-all-internet-connections
+
+qperf: https://www.opsdash.com/blog/network-performance-linux.html
+
+
 
 
 ## Measuring elapsed time
