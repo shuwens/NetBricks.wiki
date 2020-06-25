@@ -200,6 +200,8 @@ nethogs
 
 iptraf-ng
 
+https://www.slashroot.in/linux-iptraf-and-iftop-monitor-and-analyse-network-traffic-and-bandwidth
+
 sar: https://askubuntu.com/questions/257263/how-to-display-network-traffic-in-the-terminal
 
 ifstat
@@ -213,6 +215,12 @@ slurm
 nettop: https://askubuntu.com/questions/333921/list-all-internet-connections
 
 qperf: https://www.opsdash.com/blog/network-performance-linux.html
+
+https://opensourceforu.com/2016/10/network-performance-monitoring/
+
+https://support.cumulusnetworks.com/hc/en-us/articles/216509388-Throughput-Testing-and-Troubleshooting
+
+
 
 
 
