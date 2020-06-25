@@ -174,6 +174,25 @@ tools/tcpsubnet: Summarize and aggregate TCP send by subnet. Examples.
 
 tools/tcptracer: Trace TCP established connections (connect(), accept(), close()). Examples.
 
+### new (udp)
+
+https://www.unixmen.com/iptraf-tcpudp-network-monitoring-utility/
+
+https://www.tecmint.com/watch-tcp-and-udp-ports-in-linux/
+
+https://www.tecmint.com/20-netstat-commands-for-linux-network-management/
+
+https://askubuntu.com/questions/257263/how-to-display-network-traffic-in-the-terminal
+
+https://askubuntu.com/questions/333921/list-all-internet-connections
+
+https://blog.packagecloud.io/eng/2017/02/06/monitoring-tuning-linux-networking-stack-sending-data/
+
+https://www.cyberciti.biz/tips/linux-investigate-sockets-network-connections.html
+
+https://linuxhint.com/send_receive_udp_packets_linux_cli/
+
+
 
 ## Measuring elapsed time
 
