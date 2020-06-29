@@ -221,10 +221,6 @@ https://opensourceforu.com/2016/10/network-performance-monitoring/
 https://support.cumulusnetworks.com/hc/en-us/articles/216509388-Throughput-Testing-and-Troubleshooting
 
 
-
-
-
-
 ## Measuring elapsed time
 
 [std::time](https://doc.rust-lang.org/std/time/struct.SystemTime.html)
@@ -234,3 +230,30 @@ https://docs.rs/chrono/0.4.9/chrono/
 https://doc.rust-lang.org/beta/std/time/struct.Instant.html
 
 https://docs.rs/time/0.1.42/time/
+
+
+## iptraf-ng
+
+https://github.com/sandreae/jacktrip_tests/blob/21c84b706e22c8fc1de184307de5f8f966343630/loopback_recording/_loopback_recording.sh
+
+https://github.com/JeremyMonitor/SupervisionScripts/blob/3554daa09ff5c5568e705662f8b92a08f3806a8a/check_TOP_IP.sh
+
+https://github.com/ramlohith/NOCManager/blob/b2fef82812fe54b3b7c88c69c9f3e229b2055d16/testing.sh
+
+https://github.com/sandreae/jacktrip_tests/blob/21c84b706e22c8fc1de184307de5f8f966343630/loopback_recording/_loopback_recording.sh
+
+https://github.com/CentOS/sig-core-t_functional/blob/58528f85c77d6e8cbcdd13981def0b0e585af84e/tests/p_iptraf/5-test_iptraf.sh
+
+https://github.com/dekuRockShooter/home/blob/c269d92c51ca5edd415ec082247fda018026e265/scripts/deku_iptraf.sh
+
+https://github.com/autotest/autotest-client-tests/blob/994485ce4d4a1bd3926b1e2b846d2c23d427e917/linux-tools/iptraf_ng/iptraf.sh
+
+https://github.com/subhshetty/iptraf-ng/blob/2aebc41b53e87edf1ec5704dedd1e3606a00ee8d/iptraf-ng.sh
+
+https://github.com/aewnfin/helperDoc/blob/75152d799597eaa53830993e0183c88e06384312/%E5%B7%A5%E7%A8%8B%E5%B8%88/%E8%BF%90%E7%BB%B4/tools/%E7%BD%91%E7%BB%9C%E6%B5%81%E9%87%8F.sh
+
+https://github.com/usui-tk/amazon-ec2-userdata
+
+https://github.com/maravento/gateproxy/blob/8ec1f839517b651c11a63c325c0ac572be81fa83/gateproxy.sh
+
+https://github.com/sandreae/jacktrip_tests/blob/21c84b706e22c8fc1de184307de5f8f966343630/loopback_recording/_loopback_recording.sh
