@@ -17,6 +17,50 @@
 <!-- vim-markdown-toc -->
 ## Instrumentation and measurement
 
+## ps 2: figure out how to calculate child process together
+
+https://stackoverflow.com/questions/38341366/how-to-specify-commandline-arguments-in-pgrep-in-bash
+
+https://stackoverflow.com/questions/29879057/pgrep-command-not-returning-pid
+
+https://linuxize.com/post/pgrep-command-in-linux/
+
+https://unix.stackexchange.com/questions/74185/how-can-i-prevent-grep-from-showing-up-in-ps-results
+
+https://unix.stackexchange.com/questions/428035/linux-use-pgrep-command
+
+https://unix.stackexchange.com/questions/285147/do-not-produce-output-when-process-does-not-exist
+
+https://unix.stackexchange.com/questions/507290/why-cant-i-get-pgrep-output-right-to-variable-on-bash-script
+
+https://unix.stackexchange.com/questions/267007/pgrep-full-match-not-work-only-part-why
+
+https://serverfault.com/questions/77162/how-to-get-pgrep-to-display-full-process-info/210823
+
+https://www.howtogeek.com/448271/how-to-use-the-ps-command-to-monitor-linux-processes/
+
+https://www.tecmint.com/ps-command-examples-for-linux-process-monitoring/
+
+https://www.linuxtechi.com/ps-command-examples-monitor-linux-processes/
+
+https://superuser.com/questions/102005/how-can-i-display-the-memory-usage-of-each-process-if-i-do-a-ps-ef
+
+https://superuser.com/questions/363169/ps-how-can-i-recursively-get-all-child-process-for-a-given-pid
+
+https://superuser.com/questions/1416328/check-total-usage-of-physical-memory-and-cpu-for-a-program-on-linux
+
+https://stackoverflow.com/questions/938733/total-memory-used-by-python-process
+
+https://stackoverflow.com/questions/38751772/how-do-i-find-the-total-memory-and-cpu-usage-of-a-process-and-all-of-its-childre
+
+https://unix.stackexchange.com/questions/20483/how-to-find-which-process-is-causing-high-cpu-usage
+
+https://unix.stackexchange.com/questions/554/how-to-monitor-cpu-memory-usage-of-a-single-process
+
+https://unix.stackexchange.com/questions/147857/how-to-find-the-cpu-and-memory-usage-of-child-processes
+
+
+
 ## top
 
 https://askubuntu.com/questions/56266/how-to-log-memory-and-cpu-usage-of-an-application
