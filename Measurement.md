@@ -17,7 +17,7 @@
 <!-- vim-markdown-toc -->
 ## Instrumentation and measurement
 
-## ps 2: figure out how to calculate child process together
+### ps 2: figure out how to calculate child process together
 
 https://stackoverflow.com/questions/38341366/how-to-specify-commandline-arguments-in-pgrep-in-bash
 
