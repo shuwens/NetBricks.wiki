@@ -34,6 +34,9 @@ use io uring to improve it in terms of not to cross the kernel boundary
 
 https://users.rust-lang.org/t/towards-a-more-perfect-rustio/18570
 
+# zero copy io and kernel bypassing
+
+https://stackoverflow.com/questions/18343365/zero-copy-networking-vs-kernel-bypass
 
 
 # Async IO
