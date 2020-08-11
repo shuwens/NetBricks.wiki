@@ -26,6 +26,16 @@ https://chilimatic.hashnode.dev/threads-in-rust-cjwmbxw9e003pzjs19n7pa0bt
 
 https://hacks.mozilla.org/2019/02/fearless-security-thread-safety/
 
+# io uring
+
+asyncy, tokio, async-std, smoll --- they all use epoll to interact with the OS so it will hit the OS a lot (syscalls) with overhead. 
+
+use io uring to improve it in terms of not to cross the kernel boundary
+
+https://users.rust-lang.org/t/towards-a-more-perfect-rustio/18570
+
+
+
 # Async IO
 [Rust async IO book](https://rust-lang.github.io/async-book/)
 
