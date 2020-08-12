@@ -8,6 +8,10 @@
 
 <!-- vim-markdown-toc -->
 
+## Transmission config
+
+https://forums.sonarr.tv/t/getting-nowhere-with-transmission-setup/3795/3
+
 ## Cargo tools
 
 https://github.com/crev-dev/cargo-crev
