@@ -78,6 +78,23 @@ https://github.com/image-rs/y4m
 
 # P2P downloader
 
+## Use qBitTorrent
+
+### invoke shell cmd
+
+https://github.com/google/rust-shell
+
+https://docs.rs/shellfn/0.1.1/shellfn/
+
+https://crates.io/crates/shell-words
+
+https://crates.io/crates/shellexpand
+
+https://crates.io/crates/run_script
+
+
+
+
 ## Enable random write instead of sequencial
 
 https://stackoverflow.com/questions/33192166/write-system-call-c-hdd-sequential-or-random-access
