@@ -78,7 +78,23 @@ https://github.com/image-rs/y4m
 
 # P2P downloader
 
+## use Deluge 
+
+https://dev.deluge-torrent.org/wiki/UserGuide/ThinClient
+
+https://whatbox.ca/wiki/Deluge_Console_Documentation
+
+
+https://manpages.debian.org/unstable/deluge-console/deluge-console.1.en.html
+
+https://www.mankier.com/1/deluge-console
+
+
+
 ## Use qBitTorrent
+
+https://github.com/fedarovich/qbittorrent-cli/wiki/Getting-Started
+
 
 ### invoke shell cmd
 
