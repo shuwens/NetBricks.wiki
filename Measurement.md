@@ -56,14 +56,18 @@ https://unix.stackexchange.com/questions/209689/sum-the-memory-usages-of-all-the
 https://unix.stackexchange.com/questions/13968/show-top-five-cpu-consuming-processes-with-ps
 
 ### 8
+https://stackoverflow.com/questions/1221555/retrieve-cpu-usage-and-memory-usage-of-a-single-process-on-linux
 
+top -b -n 2 -d 0.2 -p 6962 | tail -1 | awk '{print $9}'
 
 ### 9
-
+https://phoenixnap.com/kb/check-cpu-usage-load-linux
 
 ### 10
+https://www.cyberciti.biz/tips/how-do-i-find-out-linux-cpu-utilization.html
 
-
+### 11
+https://linoxide.com/monitoring-2/10-tools-monitor-cpu-performance-usage-linux-command-line/
 
 
 ## Instrumentation and measurement
