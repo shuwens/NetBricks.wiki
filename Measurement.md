@@ -15,6 +15,34 @@
 * [Measuring elapsed time](#measuring-elapsed-time)
 
 <!-- vim-markdown-toc -->
+
+## CPU/mem measure again
+
+### 1 
+https://stackoverflow.com/questions/1221555/retrieve-cpu-usage-and-memory-usage-of-a-single-process-on-linux
+
+### 2
+https://unix.stackexchange.com/questions/288589/get-chromes-total-memory-usage
+
+ detailed output, in kB apparently
+smem -t -P chrom
+ just the total PSS, with automatic unit:
+smem -t -k -c pss -P chrom | tail -n 1
+
+## 3
+https://stackoverflow.com/questions/1221555/retrieve-cpu-usage-and-memory-usage-of-a-single-process-on-linux
+
+top -b -n 2 -d 0.2 -p 6962 | tail -1 | awk '{print $9}'
+
+
+### 4
+https://askubuntu.com/questions/56266/how-to-log-memory-and-cpu-usage-of-an-application
+
+top -b -d 10 -n 3 >> top-file
+
+
+
+
 ## Instrumentation and measurement
 
 ### ps 2: figure out how to calculate child process together
