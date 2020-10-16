@@ -40,13 +40,28 @@ smem -t -k -c pss -P chrom | tail -n 1
 ## 3
 https://stackoverflow.com/questions/1221555/retrieve-cpu-usage-and-memory-usage-of-a-single-process-on-linux
 
-top -b -n 2 -d 0.2 -p 6962 | tail -1 | awk '{print $9}'
-
-
 ### 4
 https://askubuntu.com/questions/56266/how-to-log-memory-and-cpu-usage-of-an-application
 
 top -b -d 10 -n 3 >> top-file
+
+### 5
+https://stackoverflow.com/questions/16726779/how-do-i-get-the-total-cpu-usage-of-an-application-from-proc-pid-stat
+
+### 6: sum ps mem
+https://unix.stackexchange.com/questions/209689/sum-the-memory-usages-of-all-the-processes-of-a-program
+
+
+### 7
+https://unix.stackexchange.com/questions/13968/show-top-five-cpu-consuming-processes-with-ps
+
+### 8
+
+
+### 9
+
+
+### 10
 
 
 
