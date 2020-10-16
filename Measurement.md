@@ -21,12 +21,20 @@
 ### 1 
 https://stackoverflow.com/questions/1221555/retrieve-cpu-usage-and-memory-usage-of-a-single-process-on-linux
 
+pidstat -u 1 10 | grep ^Average | sort -r -n -b -k 8,8
+
+top -b -n 2 -d 0.2 -p 6962 | tail -1 | awk '{print $9}'
+
+
 ### 2
 https://unix.stackexchange.com/questions/288589/get-chromes-total-memory-usage
 
  detailed output, in kB apparently
+
 smem -t -P chrom
+
  just the total PSS, with automatic unit:
+
 smem -t -k -c pss -P chrom | tail -n 1
 
 ## 3
