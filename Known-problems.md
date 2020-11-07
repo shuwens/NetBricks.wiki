@@ -44,6 +44,9 @@ https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=841420
 https://unix.stackexchange.com/questions/319761/cannot-compile-kernel-error-kernel-does-not-support-pic-mode/319830
 
 
+Add '-Wno-implicit-fallthrough'
+
+
 ## compiler NetBricks
 
 Only works on Ubuntu kernel 4, Ubuntu kernel 5 will incur this error: `code model kernel does not support PIC mode`
