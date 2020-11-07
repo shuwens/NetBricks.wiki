@@ -3,7 +3,7 @@
 
 * [DPDK issues](#dpdk-issues)
 * [RDR proxy](#rdr-proxy)
-        * [FFI safe](#ffi-safe)
+* [FFI safe](#ffi-safe)
 * [Running NetBricks](#running-netbricks)
         * [run netbricks on multi-core](#run-netbricks-on-multi-core)
         * [NUMA socket setup](#numa-socket-setup)
@@ -186,6 +186,13 @@ stack backtrace:
 warning: `extern` block uses type `u128` which is not FFI-safe: 128-bit integers don't currently have a known stable ABI
     --> /home/jethros/dev/netbricks/target/release/build/e2d2-42204544dcf174cd/out/dpdk_bindings.rs:4133:18
 ```
+
+https://github.com/rust-lang/rust-bindgen/issues/1549
+
+https://github.com/rust-lang/rust/issues/54341
+
+https://github.com/zmwangx/rust-ffmpeg-sys/commit/d54e5590c444a56774e44b2977efd929e1ab4d07#diff-d0d98998092552a1d3259338c2c71e118a5b8343dd4703c0c7f552ada7f9cb42
+
 
 ## Running NetBricks
 
