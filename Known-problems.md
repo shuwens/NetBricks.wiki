@@ -44,7 +44,17 @@ https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=841420
 https://unix.stackexchange.com/questions/319761/cannot-compile-kernel-error-kernel-does-not-support-pic-mode/319830
 
 
-Add '-Wno-implicit-fallthrough'
+### Add '-Wno-implicit-fallthrough'
+
+https://dpdkdashboard.iol.unh.edu/results/dashboard/patchsets/6912/
+
+https://gitea.ananwork.com/mirrors/dpdk/commit/c96bbbd010f7abb88c2ca2ed9dfc5ecd37e9027d
+
+https://www.mail-archive.com/dev@dpdk.org/msg143955.html
+
+https://patches.openembedded.org/patch/163671/
+
+https://patches.dpdk.org/patch/57239/
 
 
 ## compiler NetBricks
