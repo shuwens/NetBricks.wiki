@@ -41,6 +41,13 @@
 
 # DPDK setup
 
+http://git.dpdk.org/dpdk/refs/tags
+
+http://static.dpdk.org/rel/
+
+https://git.dpdk.org/dpdk-stable/refs
+
+
 # Ubuntu setup
 ## BIOS
 [ovs dpdk recommend](http://docs.openvswitch.org/en/latest/intro/install/dpdk/)
