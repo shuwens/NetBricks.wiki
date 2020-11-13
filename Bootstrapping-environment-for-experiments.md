@@ -41,6 +41,8 @@
 
 # DPDK setup
 
+http://core.dpdk.org/download/
+
 http://git.dpdk.org/dpdk/refs/tags
 
 http://static.dpdk.org/rel/
