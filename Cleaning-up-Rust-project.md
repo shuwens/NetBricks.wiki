@@ -1,5 +1,8 @@
 # Use miri
--Zmiri-disable-stacked-borrows
+
+cargo clean
+MIRIFLAGS="-Zmiri-disable-stacked-borrows -Zmiri-track-raw-pointers" cargo miri test
+
 
 
 # Check outdated or duplicated Rust crates
