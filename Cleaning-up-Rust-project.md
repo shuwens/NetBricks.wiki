@@ -1,3 +1,5 @@
+# cargo clippy
+
 # Use miri
 
 cargo clean
