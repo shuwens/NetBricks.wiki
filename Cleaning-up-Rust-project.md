@@ -3,6 +3,7 @@
 # Use miri
 
 cargo clean
+
 MIRIFLAGS="-Zmiri-disable-stacked-borrows -Zmiri-track-raw-pointers" cargo miri test
 
 
