@@ -35,7 +35,30 @@ jethros ALL = (ALL) NOPASSWD: /home/jethros/data/cargo-target/release/pvn-tlsv-r
 jethros ALL = (ALL) NOPASSWD: /home/jethros/data/cargo-target/release/pvn-tlsv-p2p-xcdr-coexist-app
 jethros ALL = (ALL) NOPASSWD: /home/jethros/data/cargo-target/release/pvn-tlsv-rdr-p2p-xcdr-coexist-app
 
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/cleanup.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/nb_setup.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/post_nb_setup.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/setup.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/tunning.sh
 
 
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/app_run.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/run_pvnf_chain.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/run_pvnf_coresident.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/run_pvnf_inst.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/run_pvnf_mix.sh
+
+
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/exec_fragmentation.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/p2p_cleanup_nb.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/p2p_config_leecher.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/p2p_run_nb.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/p2p_setup_leecher.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/p2p_setup_seeder.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/p2p_cleanup_leecher.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/p2p_cleanup_seeder.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/p2p_config_nb.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/p2p_run_seeder.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/p2p_setup_nb.sh
 
 ```
