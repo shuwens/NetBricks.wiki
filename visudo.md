@@ -41,13 +41,11 @@ jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/post_nb_setup.sh
 jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/setup.sh
 jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/tunning.sh
 
-
 jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/app_run.sh
 jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/run_pvnf_chain.sh
 jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/run_pvnf_coresident.sh
 jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/run_pvnf_inst.sh
 jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/run_pvnf_mix.sh
-
 
 jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/exec_fragmentation.sh
 jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/p2p_cleanup_nb.sh
@@ -60,5 +58,23 @@ jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/p2p_cleanup_s
 jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/p2p_config_nb.sh
 jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/p2p_run_seeder.sh
 jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/p2p_expr/p2p_setup_nb.sh
+
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/check_transmission.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/mon_finished_transmission.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/pcpu.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/rdr_cleanup.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/rm_finished_transmission.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/xcdr_cleanup.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/measure.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/p2p_cleanup_nb.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/pmem.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/restart_transmission.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/service_restart_transmission.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/mon_finished_deluge.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/p2p_cleanup_transmission.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/ptop.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/rm_all_transmission.sh
+jethros ALL = (ALL) NOPASSWD: /home/jethros/dev/pvn/utils/netbricks_expr/setup_transmission.sh
+
 
 ```
