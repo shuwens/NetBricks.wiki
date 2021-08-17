@@ -24,6 +24,12 @@
 
 <!-- vim-markdown-toc -->
 
+
+## running deluge 
+
+https://github.com/deluge-torrent/deluge/pull/270
+
+
 ## DPDK issues
 
 using later Linux version will incur the
