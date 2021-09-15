@@ -1,6 +1,7 @@
 ## config DPDK testpmd to forwarding mode
 
-
+### methods
+https://stackoverflow.com/questions/62230062/how-to-connect-to-the-internet-from-dpdk-running-in-a-vm
 
 
 ### read
