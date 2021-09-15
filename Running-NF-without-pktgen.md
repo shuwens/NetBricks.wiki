@@ -1,6 +1,38 @@
+### read
+
+https://stackoverflow.com/questions/52119451/reading-dpdk-output
+
+
 https://stackoverflow.com/questions/52277448/no-traffic-emerges-in-dpdk-rx-tx-callbacks-sample-application
 
+https://stackoverflow.com/questions/68836518/scapy-traffic-generator-for-dpdk-l3fwd-application
+
+https://stackoverflow.com/questions/43246174/how-to-send-and-receive-data-using-dpdk
+
+https://stackoverflow.com/questions/67386959/unable-to-capture-vlan-tagged-packets-using-dpdk
+
+
+
+
+
+
+### other resource
+
+https://levelup.gitconnected.com/building-a-high-performance-linux-based-traffic-generator-with-dpdk-93bb9904416c
+
+https://codilime.com/blog/how-can-dpdk-access-devices-from-user-space/
 
 https://stackoverflow.com/questions/56449473/run-dpdk-pktgen-and-packet-capture-in-one-vm
 
 https://stackoverflow.com/questions/43246174/how-to-send-and-receive-data-using-dpdk
+
+https://github.com/Juniper/warp17
+
+http://artifacts.opnfv.org/samplevnf/docs/testing_developer/index.html
+
+
+### dpdk doc
+
+https://doc.dpdk.org/guides/howto/packet_capture_framework.html
+
+https://doc.dpdk.org/guides-19.08/howto/packet_capture_framework.html
