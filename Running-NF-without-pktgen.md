@@ -1,12 +1,22 @@
 ## config DPDK testpmd to forwarding mode
-
+https://github.com/search?o=desc&q=testpmd+tun+tap+dpdk&s=indexed&type=Code
 
 
 ### tun tap interface
+https://doc.dpdk.org/guides/nics/tap.html
+
+https://doc.dpdk.org/guides-17.05/nics/tap.html
+
+
 https://stackoverflow.com/questions/67695843/connect-docker-containers-to-tap-interface
 
 https://stackoverflow.com/questions/66382340/is-it-possible-to-use-the-dpdk-kni-as-a-tun-device
 
+https://stackoverflow.com/questions/57109819/how-to-receive-data-from-tun-interface-to-dpdk-binded-nic
+
+### kni (faster than tun tap)
+
+https://dpdk.readthedocs.io/en/v16.04/prog_guide/kernel_nic_interface.html
 
 ### methods
 https://stackoverflow.com/questions/62230062/how-to-connect-to-the-internet-from-dpdk-running-in-a-vm
