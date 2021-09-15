@@ -4,6 +4,11 @@
 https://stackoverflow.com/questions/62230062/how-to-connect-to-the-internet-from-dpdk-running-in-a-vm
 
 
+### tun tap interface
+https://stackoverflow.com/questions/67695843/connect-docker-containers-to-tap-interface
+
+https://stackoverflow.com/questions/66382340/is-it-possible-to-use-the-dpdk-kni-as-a-tun-device
+
 ### read
 
 https://stackoverflow.com/questions/52119451/reading-dpdk-output
