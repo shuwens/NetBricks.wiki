@@ -1,3 +1,8 @@
+## config DPDK testpmd to forwarding mode
+
+
+
+
 ### read
 
 https://stackoverflow.com/questions/52119451/reading-dpdk-output
