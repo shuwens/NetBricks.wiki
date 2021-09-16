@@ -63,3 +63,12 @@ https://stackoverflow.com/questions/68836518/scapy-traffic-generator-for-dpdk-l3
 https://doc.dpdk.org/guides/howto/packet_capture_framework.html
 
 https://doc.dpdk.org/guides-19.08/howto/packet_capture_framework.html
+
+
+### scripts
+
+https://github.com/mishuang2017/mi/blob/c567cebb2916b566882b28f045dc00e11acaf2a5/bashrc
+
+https://github.com/mishuang2017/mi/blob/ed7bcea0f8c80700c2b9bef7833fca7e6511ef8c/ubuntu/bashrc
+
+https://github.com/autotest/tp-libvirt/blob/440dd30dbcc31b383b7d2f38efc968fb82a07bca/libvirt/tests/src/virtual_network/iface_options.py
