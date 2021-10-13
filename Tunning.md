@@ -40,11 +40,11 @@ The value of this isolcpus depends on your environment and usage. This example r
 
 ### nohz && nohz_full
 
-nohz =           [KNL] Boottime enable/disable dynamic ticks
+       nohz =           [KNL] Boottime enable/disable dynamic ticks
                         Valid arguments: on, off
                         Default: on
 
-nohz_full=      [KNL,BOOT]
+       nohz_full=      [KNL,BOOT]
                         The argument is a cpu list, as described above.
                         In kernels built with CONFIG_NO_HZ_FULL=y, set
                         the specified list of CPUs whose tick will be stopped
