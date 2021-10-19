@@ -39,6 +39,8 @@
 
 <!-- vim-markdown-toc -->
 
+https://stackoverflow.com/questions/13583146/whole-one-core-dedicated-to-single-process
+
 # DPDK setup
 
 http://core.dpdk.org/download/
