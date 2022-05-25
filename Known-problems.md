@@ -301,6 +301,9 @@ Issue [here](https://github.com/rust-lang/rfcs/pull/1358#issuecomment-217736851)
 * [rfcs/text/1358-repr-align.md](https://github.com/rust-lang/rfcs/blob/master/text/1358-repr-align.md)
 * [repr(packed) allows invalid unaligned loads #27060](https://github.com/rust-lang/rust/issues/27060)
 
+[The fix](https://github.com/rust-lang/rust-bindgen/issues/1498)
+
+
 ## Issue 3: features
 
 **Description:** the `heap_api` and `unique` features in `framework/src/lib.rs` are causing compiling errors.
